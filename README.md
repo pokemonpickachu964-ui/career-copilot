@@ -11,8 +11,9 @@ No Docker, no external database, no API keys required.
 ## What it does
 
 - **Real postings, matched to your resume.** A snapshot of live openings from a public GitHub feed
-  (MIT licensed, rebuilt daily, employer apply links) is seeded at startup, and `Settings → Real
-  postings feed` refreshes it. Sample ads stay for the scripted demo; every surface labels which is which.
+  (MIT licensed, rebuilt daily, employer apply links) is seeded at startup, and
+  `POST /api/v1/jobs/market/refresh` (or `scripts/fetch_market_jobs.py`) refreshes it. Sample ads stay
+  for the scripted demo; every surface labels which is which.
 
 | Module | What you get |
 | --- | --- |

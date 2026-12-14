@@ -79,3 +79,10 @@ Notes:
   Matches rows gained the same button.
 - Fixed staleness detection to compare job ids (a feed refresh with an unchanged count used to leave
   every user without matches). Tests 57 -> 58.
+
+### UI copy trim (user request)
+- Settings: removed the "Real postings feed" and "About this build" sections (version, matching weights,
+  TF-IDF/embeddings, LLM wording, ranker metrics, feed/commit/snapshot rows) plus their dead state and
+  effects; 270 -> 162 lines. Feed refresh remains available as `POST /api/v1/jobs/market/refresh`.
+- Footer: dropped "built for a university submission" and the FastAPI/React/scikit-learn trust line
+  (its string key removed too). Docs updated to match - no removed UI referenced anywhere.

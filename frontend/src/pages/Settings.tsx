@@ -16,47 +16,7 @@ export default function Settings() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [confirmOpen, setConfirmOpen] = useState(false);
-  const [market, setMarket] = useState<{
-    feed: string | null; commit: string; fetched_at: string | null; count: number; active_in_db?: number; note: string;
-  } | null>(null);
-  const [marketBusy, setMarketBusy] = useState(false);
-  const [marketMsg, setMarketMsg] = useState("");
   const [confirmText, setConfirmText] = useState("");
-  const [meta, setMeta] = useState<{
-    llm_enabled: boolean;
-    embedding_provider: string;
-    version: string;
-    ranker?: { active: string; metrics?: { ndcg_at_10?: number; synthetic?: boolean } };
-  } | null>(null);
-
-  useEffect(() => {
-    api
-      .meta()
-      .then((data) =>
-        setMeta({
-          llm_enabled: data.llm_enabled,
-          embedding_provider: data.embedding_provider,
-          version: data.version,
-          ranker: data.ranker,
-        }),
-      )
-      .catch(() => setMeta(null));
-    api.marketInfo().then(setMarket).catch(() => setMarket(null));
-  }, []);
-
-  async function refreshFeed() {
-    setMarketBusy(true);
-    setMarketMsg("");
-    try {
-      const result = await api.refreshMarket();
-      setMarketMsg(result.ok ? `Refreshed: ${result.count} live postings.` : `Feed unreachable (${result.reason}). Keeping the bundled snapshot.`);
-      setMarket(await api.marketInfo());
-    } catch (err) {
-      setMarketMsg(err instanceof ApiError ? err.message : "Refresh failed.");
-    } finally {
-      setMarketBusy(false);
-    }
-  }
 
   useEffect(() => {
     if (user) {
@@ -164,74 +124,6 @@ export default function Settings() {
             </button>
           </div>
         </form>
-      </section>
-
-      <section className="card p-5">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="section-title">Real postings feed</h2>
-          <button type="button" className="btn-ghost text-xs" onClick={refreshFeed} disabled={marketBusy}>
-            {marketBusy ? "Refreshing…" : "Refresh from source"}
-          </button>
-        </div>
-        <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
-          <div>
-            <dt className="label">Source</dt>
-            <dd className="break-all">{market?.feed ?? "—"}</dd>
-          </div>
-          <div>
-            <dt className="label">Live postings</dt>
-            <dd>
-              {market?.active_in_db ?? market?.count ?? 0} open roles{" "}
-              <Badge tone="green">real apply links</Badge>
-            </dd>
-          </div>
-          <div>
-            <dt className="label">Snapshot</dt>
-            <dd>
-              {market?.fetched_at ? new Date(market.fetched_at).toLocaleString() : "—"}{" "}
-              <span className="text-xs text-slate-500 dark:text-slate-400">commit {market?.commit || "—"}</span>
-            </dd>
-          </div>
-          <div>
-            <dt className="label">How it is used</dt>
-            <dd className="text-xs">{market?.note ?? "Each row keeps the employer's own apply URL."}</dd>
-          </div>
-        </dl>
-        {marketMsg && (
-          <p className="mt-3 rounded-lg bg-slate-100 px-3 py-2 text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-            {marketMsg}
-          </p>
-        )}
-      </section>
-
-      <section className="card p-5">
-        <h2 className="section-title">About this build</h2>
-        <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
-          <div>
-            <dt className="label">Version</dt>
-            <dd>{meta?.version ?? "—"}</dd>
-          </div>
-          <div>
-            <dt className="label">Matching</dt>
-            <dd>TF-IDF + weighted rules (0.35 semantic, 0.25 skills, 0.15 experience, 0.15 education, 0.10 location)</dd>
-          </div>
-          <div>
-            <dt className="label">Embeddings</dt>
-            <dd>{meta?.embedding_provider ?? "tfidf"}</dd>
-          </div>
-          <div>
-            <dt className="label">LLM wording</dt>
-            <dd>{meta?.llm_enabled ? "enabled" : "off — templates used"}</dd>
-          </div>
-          <div>
-            <dt className="label">Ranker</dt>
-            <dd>
-              {meta?.ranker?.active === "xgboost"
-                ? `XGBoost rank:pairwise (NDCG@10 ${meta.ranker.metrics?.ndcg_at_10 ?? "—"}, synthetic labels)`
-                : "weighted rules (0.85 match + 0.07 recency + 0.05 salary + 0.03 trust)"}
-            </dd>
-          </div>
-        </dl>
       </section>
 
       <section className="card border-rose-200 p-5 dark:border-rose-900">

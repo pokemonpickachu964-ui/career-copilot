@@ -55,7 +55,8 @@ Small, deliberate choices made while building. One line each.
   licensed, rebuilt daily from employers' own ATS links, and readable through the GitHub contents API
   without a key. `seed/market_jobs.json` is a snapshot (503 open roles, commit recorded) so the app
   works with no network; `POST /api/v1/jobs/market/refresh` re-pulls it live and `scripts/fetch_market_jobs.py`
-  does the same offline.
+  does the same offline. The refresh is deliberately not exposed as a Settings button: the page keeps to
+  account actions, and feed maintenance stays an API/CLI operation.
 - **Live postings are matched on the evidence they publish, never on invented requirements.** The feed
   ships role, employer, location and apply URL — no description. Such rows are `detail_level = "title"`:
   the experience and education terms are dropped and the remaining weights (semantic, skills, location)

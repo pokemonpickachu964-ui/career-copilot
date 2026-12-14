@@ -46,7 +46,6 @@ export const s = {
       { step: "3", title: "Match and close gaps", body: "Ranked jobs, then a roadmap and a simulator that shows the % you gain per skill." },
     ],
     demoNote: "Sample jobs are labelled 'Sample'. No sign-up needed for the demo.",
-    trust: "Built with FastAPI, React and scikit-learn. Your resume stays in this app.",
   },
 
   auth: {

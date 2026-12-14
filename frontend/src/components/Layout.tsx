@@ -139,9 +139,8 @@ export function Layout({ children }: { children: ReactNode }) {
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6">{children}</main>
 
       <footer className="border-t border-slate-200 py-6 dark:border-slate-800">
-        <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 text-xs text-slate-500 dark:text-slate-400">
-          <p>{s.appName} · sample data, no accounts required · built for a university submission</p>
-          <p>{s.landing.trust}</p>
+        <div className="mx-auto max-w-6xl px-4 text-xs text-slate-500 dark:text-slate-400">
+          <p>{s.appName}</p>
         </div>
       </footer>
     </div>
