@@ -107,15 +107,14 @@ def ranked_rows(db: Session, user: User, jobs: list[Job] | None = None) -> list[
             "job": job,
             "median": medians.get((job.country or "", job.currency or "")),
         })
-    ranker = matching.get_ranker()
     for row in rows:
         row["_median"] = row.pop("median")
-    for row in rows:
-        single = ranker.rank([{**row, "job": row["job"]}], row["_median"])
-        row["rank_score"] = single[0]["rank_score"]
-        row["rank_parts"] = single[0]["rank_parts"]
-    rows.sort(key=lambda r: r["rank_score"], reverse=True)
-    return rows
+    ranker = matching.get_ranker()
+    ranked = ranker.rank(rows)
+    if ranker.name == "xgboost":
+        return ranked
+    ranked.sort(key=lambda r: r["rank_score"], reverse=True)
+    return ranked
 
 
 def explain(match: Match, job: Job) -> dict:

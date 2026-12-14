@@ -158,7 +158,8 @@ class Ranker:
         for row in rows:
             match = row["match"]["match_score"] / 100.0
             rec = recency_score(getattr(row["job"], "posted_at", None))
-            sal = salary_fit(row["job"], market_median)
+            median = row.get("_median", market_median)
+            sal = salary_fit(row["job"], median)
             trust = trust_score(getattr(row["job"], "source", "seed"))
             row["rank_parts"] = {"match": round(match, 3), "recency": round(rec, 3),
                                  "salary": round(sal, 3), "source_trust": round(trust, 3)}

@@ -95,6 +95,15 @@ def metrics():
         db.close()
 
 
+def _ranker_info() -> dict:
+    try:
+        from app.services.ranker_ml import info
+
+        return info()
+    except Exception:  # noqa: BLE001
+        return {"active": "weighted", "fallback": "weighted"}
+
+
 @app.get("/api/meta", tags=["meta"])
 def meta():
     return {
@@ -103,6 +112,7 @@ def meta():
         "demo_mode": settings.DEMO_MODE,
         "llm_enabled": bool(settings.LLM_BASE_URL and settings.LLM_API_KEY and settings.LLM_MODEL),
         "embedding_provider": "provider" if (settings.EMBEDDING_MODEL and settings.LLM_API_KEY) else "tfidf",
+        "ranker": _ranker_info(),
         "demo_accounts": [
             {"role": "jobseeker", "email": "demo.jobseeker@careercopilot.dev"},
             {"role": "recruiter", "email": "demo.recruiter@careercopilot.dev"},

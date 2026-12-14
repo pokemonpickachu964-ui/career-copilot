@@ -17,12 +17,24 @@ export default function Settings() {
   const [notice, setNotice] = useState("");
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [confirmText, setConfirmText] = useState("");
-  const [meta, setMeta] = useState<{ llm_enabled: boolean; embedding_provider: string; version: string } | null>(null);
+  const [meta, setMeta] = useState<{
+    llm_enabled: boolean;
+    embedding_provider: string;
+    version: string;
+    ranker?: { active: string; metrics?: { ndcg_at_10?: number; synthetic?: boolean } };
+  } | null>(null);
 
   useEffect(() => {
     api
       .meta()
-      .then((data) => setMeta({ llm_enabled: data.llm_enabled, embedding_provider: data.embedding_provider, version: data.version }))
+      .then((data) =>
+        setMeta({
+          llm_enabled: data.llm_enabled,
+          embedding_provider: data.embedding_provider,
+          version: data.version,
+          ranker: data.ranker,
+        }),
+      )
       .catch(() => setMeta(null));
   }, []);
 
@@ -152,6 +164,14 @@ export default function Settings() {
           <div>
             <dt className="label">LLM wording</dt>
             <dd>{meta?.llm_enabled ? "enabled" : "off — templates used"}</dd>
+          </div>
+          <div>
+            <dt className="label">Ranker</dt>
+            <dd>
+              {meta?.ranker?.active === "xgboost"
+                ? `XGBoost rank:pairwise (NDCG@10 ${meta.ranker.metrics?.ndcg_at_10 ?? "—"}, synthetic labels)`
+                : "weighted rules (0.85 match + 0.07 recency + 0.05 salary + 0.03 trust)"}
+            </dd>
           </div>
         </dl>
       </section>

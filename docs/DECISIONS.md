@@ -19,3 +19,15 @@ Small, deliberate choices made while building. One line each.
 - **Admin is never available through /auth/demo**; only jobseeker and recruiter, as specified.
 - **Login rate limit** is a plain in-memory dict (8 failures per 15 minutes per email) because a
   shared store (Redis) is out of scope for this build.
+- **XGBoost model is shipped pre-trained** (`backend/seed/ranker_model.json`) and copied into
+  `backend/data/` on first use. It is trained on synthetic + real feedback and every place that shows
+  its NDCG labels it as synthetic. Without `xgboost-cpu` installed the import fails and the weighted
+  ranker is used — the clean-copy test exercises exactly that path.
+- **The ranker is asked once per batch**, not per row: the ML model normalises its scores across the
+  batch, so calling it per row would have flattened every score to 100.
+- **`backend/requirements-ml.txt` is optional** and kept out of `requirements.txt`, so `python run.py`
+  never pulls a 100 MB wheel for a demo.
+- **Sample resumes have dates relative to today** (`seed/resumes.py` builds labels from
+  `date.today()`), so the seeded "2 years of experience" never drifts as time passes.
+- **Each sample resume belongs to its own profile**: the demo job seeker has the backend resume, and
+  two extra seeded candidates (Priya, Rohan) give the recruiter portal a real candidate list.

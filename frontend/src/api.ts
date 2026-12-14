@@ -294,6 +294,11 @@ export interface Meta {
   demo_mode: boolean;
   llm_enabled: boolean;
   embedding_provider: string;
+  ranker?: {
+    active: string;
+    fallback: string;
+    metrics?: { ndcg_at_10?: number; weighted_baseline_ndcg_at_10?: number; synthetic?: boolean };
+  };
   demo_accounts: { role: string; email: string }[];
 }
 

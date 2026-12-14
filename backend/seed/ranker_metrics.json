@@ -1,0 +1,25 @@
+{
+  "model": "XGBRanker(rank:pairwise)",
+  "features": [
+    "match",
+    "semantic",
+    "skill",
+    "exp",
+    "edu",
+    "loc",
+    "recency",
+    "salary",
+    "trust",
+    "min_exp",
+    "is_remote",
+    "visa",
+    "log_salary",
+    "has_salary"
+  ],
+  "ndcg_at_10": 0.9458,
+  "weighted_baseline_ndcg_at_10": 0.9274,
+  "synthetic": true,
+  "note": "Labels include synthetic generator rows because the feedback table is small on a fresh install. NDCG@10 is measured on held-out synthetic groups and must be read as a pipeline check, not as production quality.",
+  "eval_groups": 53,
+  "train_rows": 2616
+}

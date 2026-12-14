@@ -9,16 +9,36 @@
 - On failure: read error, change something, retry. After 2 failures use fallback.
 
 ## Phases
-- [ ] Phase 0 — Walking skeleton (health, React status page, 1 test, build, run, preview)
-- [ ] Phase 1 — Landing, auth, upload, parser, parse editor
-- [ ] Phase 2 — ATS analyzer (ring, sub-scores, fixes, ATS text)
-- [ ] Phase 3 — Jobs seed/filters/adapters, match dashboard, job detail
-- [ ] Phase 4 — Gap advisor roadmap + what-if simulator
-- [ ] Phase 5 — Tracker Kanban, feedback, analytics, recruiter, settings, delete data
-- [ ] Phase 6 — Polish (dark/light, states, 360px, a11y, PWA, strings.ts)
-- [ ] Phase 7 — XGBoost ranker (optional, only if 0-6 pass)
-- [ ] Phase 8 — Submission pack (README, reports, zip, clean-copy test)
+- [x] Phase 0 — Walking skeleton (health, React status page, 1 test, build, run, preview)
+- [x] Phase 1 — Landing, auth, upload, parser, parse editor
+- [x] Phase 2 — ATS analyzer (ring, sub-scores, fixes, ATS text)
+- [x] Phase 3 — Jobs seed/filters/adapters, match dashboard, job detail
+- [x] Phase 4 — Gap advisor roadmap + what-if simulator
+- [x] Phase 5 — Tracker Kanban, feedback, analytics, recruiter, settings, delete data
+- [x] Phase 6 — Polish (dark/light, states, 360px, a11y, PWA, strings.ts)
+- [x] Phase 7 — XGBoost ranker (optional, only if 0-6 pass)
+- [x] Phase 8 — Submission pack (README, reports, zip, clean-copy test)
 
 ## Gates per phase
 1) (cd frontend && npm run build)  2) restart via run.py  3) pytest -q
 4) /api/health  5) git commit + tick + make_zip
+
+## Gate log (each phase, run from the project root)
+
+| Phase | Build | Restart | pytest | /api/health | Commit |
+| --- | --- | --- | --- | --- | --- |
+| 0 Walking skeleton | ok | ok | 1 test ok | ok | 07f70c5 |
+| 1 Landing/auth/upload/parser | ok | ok | ok | ok | 07f70c5 |
+| 2 ATS analyzer | ok | ok | ok | ok | 07f70c5 |
+| 3 Jobs/matches/explain | ok | ok | ok | ok | 07f70c5 |
+| 4 Gap advisor + simulator | ok | ok | ok | ok | 07f70c5 |
+| 5 Tracker/analytics/recruiter/settings | ok | ok | ok | ok | 07f70c5 |
+| 6 Polish (dark mode, states, 360px, a11y, PWA, strings) | ok | ok | 45 passed | ok | see log |
+| 7 XGBoost ranker + CI + Dockerfile | n/a | ok | 45 passed | ok | see log |
+| 8 Submission pack (docs, zip, clean-copy) | ok | ok | 45 passed | ok | see log |
+
+Notes:
+- Tests: `cd backend && ../.venv/bin/python -m pytest -q` → 45 passed.
+- Server is started and stopped only through run.py (or the process tool running `python3 run.py serve`).
+- `python -m app.train_ranker` (run in backend/) → NDCG@10 0.9458 vs 0.9274 weighted baseline,
+  labelled synthetic (see backend/seed/ranker_metrics.json).
