@@ -34,7 +34,13 @@ async def lifespan(app: FastAPI):
         from app.models import Match, User
         from app.services import engine as match_engine
 
+        from app.models import Resume
+        from app.services.report import build_and_store
+
         for seeker in db.query(User).filter(User.role == "jobseeker").all():
+            for resume in db.query(Resume).filter(Resume.user_id == seeker.id).all():
+                if not resume.ats_score:
+                    build_and_store(db, seeker, resume, None)
             if db.query(Match).filter(Match.user_id == seeker.id).first() is None:
                 match_engine.recompute_matches(db, seeker)
         log.info("startup_ok", extra={"extra_fields": {"seeded": summary,

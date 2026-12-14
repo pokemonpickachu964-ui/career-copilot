@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from app.auth import current_user
 from app.db import get_db
 from app.models import Resume, User
-from app.services import ats, engine, parser, textract
+from app.services import engine, parser, textract
 from app.schemas import ParsedPatch
 
 router = APIRouter(prefix="/resumes", tags=["resumes"])
@@ -22,22 +22,9 @@ def _own(db: Session, user: User, resume_id: int) -> Resume:
 
 
 def _report(db: Session, user: User, resume: Resume, role: str | None) -> dict:
-    parsed = resume.parsed_json or {}
-    target = (role or (user.target_roles or ["Software Engineer"])[0] or "Software Engineer").strip()
-    jobs = engine.active_jobs(db)
-    from app.services.gap import role_jobs
+    from app.services.report import build_and_store
 
-    top = role_jobs(jobs, target, limit=20)
-    required = ats.required_skills_from_jds([j.jd_text or "" for j in top])
-    plain = textract.ats_plain_text(parsed.get("raw_text") or engine.resume_document(parsed))
-    report = ats.build_report(parsed, required, plain)
-    report["target_role"] = target
-    report["jobs_compared"] = len(top)
-    resume.ats_score = report["score"]
-    resume.sub_scores = {key: {"score": part["score"], "max": part["max"], "label": part["label"]}
-                         for key, part in report["sub_scores"].items()}
-    db.commit()
-    return report
+    return build_and_store(db, user, resume, role)
 
 
 @router.post("/upload", status_code=201)
