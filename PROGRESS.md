@@ -42,3 +42,14 @@ Notes:
 - Server is started and stopped only through run.py (or the process tool running `python3 run.py serve`).
 - `python -m app.train_ranker` (run in backend/) → NDCG@10 0.9458 vs 0.9274 weighted baseline,
   labelled synthetic (see backend/seed/ranker_metrics.json).
+
+## Definition of done
+
+- [x] End-to-end API test: register → upload → ATS → matches → roadmap → simulate → application (`tests/test_e2e_flow.py`)
+- [x] Unit tests: parser, ATS, skill matching, match score, gap advisor, simulator (45 tests, all pass)
+- [x] Clean-copy test: `careercopilot.zip` → /tmp/clean → `python3 run.py start` (own venv, port 8080) →
+      health ok, `/` 200, JS asset 200, ranker falls back to weighted without xgboost → `run.py stop`
+- [x] README (Windows/macOS/Linux, demo accounts, env vars, deployment)
+- [x] docs/PROJECT_REPORT.md (abstract → future scope, Mermaid architecture + ER, real output)
+- [x] docs/DEMO_AND_QA.md (5-minute script + 15 Q&A that match the code)
+- [x] careercopilot.zip built and offered for download; branch pushed to origin
