@@ -71,3 +71,11 @@ Notes:
   "Real postings only", live badges and apply links, title-level note on the job page, feed card in
   Settings with refresh.
 - Tests 51 -> 57 (parsing, company cap, mapping, detail level, weights, seeded API + filters).
+
+### Apply flow (user request)
+- `GET /api/v1/jobs/{id}/apply` → 302 to the canonical employer URL (no auth, works where window.open is
+  blocked); sample rows 409, unknown 404. Tracking params stripped from every stored/returned URL.
+- Job page: primary "Apply on company site" anchor, full URL + Copy link, host shown in the list card;
+  Matches rows gained the same button.
+- Fixed staleness detection to compare job ids (a feed refresh with an unchanged count used to leave
+  every user without matches). Tests 57 -> 58.

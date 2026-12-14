@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { api, ApiError, Job, ParsedResume } from "../api";
+import { applyHref, copyText } from "../applyLink";
 import { daysAgo, salaryText } from "../components/JobCard";
 import { Badge, ErrorBox, ScoreRing, Spinner } from "../components/ui";
 import { s } from "../strings";
@@ -14,6 +15,7 @@ export default function JobDetail() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [busy, setBusy] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     async function load() {
@@ -38,12 +40,20 @@ export default function JobDetail() {
     void load();
   }, [jobId]);
 
+  async function copyApplyLink() {
+    if (!job?.url) return;
+    setCopied(await copyText(job.url));
+    window.setTimeout(() => setCopied(false), 2000);
+  }
+
   async function track(status: "saved" | "applied") {
     setBusy(true);
     setNotice("");
     try {
       await api.saveApplication(jobId, status);
-      setNotice(status === "applied" ? "Added to the tracker as Applied." : "Saved to the tracker.");
+      setNotice(status === "applied"
+        ? "Recorded in your tracker as Applied."
+        : "Saved to your tracker.");
     } catch (err) {
       setNotice(err instanceof ApiError ? err.message : "Could not update the tracker.");
     } finally {
@@ -80,18 +90,38 @@ export default function JobDetail() {
         </div>
         <div className="flex flex-col items-end gap-2">
           {typeof job.match_score === "number" && <ScoreRing value={job.match_score} size={104} label="Match" />}
-          <div className="flex gap-2">
+          <div className="flex flex-wrap justify-end gap-2">
             <button type="button" className="btn-ghost text-xs" onClick={() => track("saved")} disabled={busy}>
-              {s.jobs.save}
+              {s.job.saveToTracker}
             </button>
-            <button type="button" className="btn-primary text-xs" onClick={() => track("applied")} disabled={busy}>
-              {s.job.apply}
-            </button>
+            {/^https?:\/\//i.test(job.url) && (
+              <a
+                className="btn-primary text-xs"
+                href={applyHref(job.id)}
+                target="_blank"
+                rel="noreferrer noopener"
+                onClick={() => void track("applied")}
+                title={`${s.job.applyHint} (${job.host || "employer site"})`}
+              >
+                {s.job.applyOnSite} ↗
+              </a>
+            )}
           </div>
           {/^https?:\/\//i.test(job.url) ? (
-            <a className="text-xs font-semibold text-indigo-600 underline dark:text-indigo-400" href={job.url} target="_blank" rel="noreferrer noopener">
-              {s.job.original} ↗
-            </a>
+            <div className="max-w-[18rem] text-right">
+              <a
+                className="break-all text-xs font-semibold text-indigo-600 underline dark:text-indigo-400"
+                href={job.url}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                {s.job.original} ↗
+              </a>
+              <p className="mt-0.5 break-all text-[11px] text-slate-500 dark:text-slate-400">{job.url}</p>
+              <button type="button" className="mt-1 text-[11px] font-semibold text-slate-600 underline dark:text-slate-300" onClick={copyApplyLink}>
+                {copied ? s.job.copied : s.job.copyLink}
+              </button>
+            </div>
           ) : (
             <p className="max-w-[15rem] text-right text-xs text-slate-500 dark:text-slate-400">{s.job.sampleOnly}</p>
           )}

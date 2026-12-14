@@ -25,7 +25,7 @@ def list_matches(
     if engine.latest_resume(db, user) is None:
         return {"items": [], "count": 0, "needs_resume": True,
                 "message": "Upload a resume to see your ranked job matches."}
-    if not db.query(engine.Match).filter(engine.Match.user_id == user.id).first():
+    if engine.stale(db, user):
         engine.recompute_matches(db, user)
     rows = engine.ranked_rows(db, user)
     if country:
@@ -60,6 +60,8 @@ def list_matches(
 
 @router.get("/matches/summary")
 def summary(db: Session = Depends(get_db), user: User = Depends(current_user)):
+    if engine.stale(db, user):
+        engine.recompute_matches(db, user)
     rows = engine.ranked_rows(db, user)
     if not rows:
         return {"count": 0, "average": 0.0, "above_70": 0, "above_50": 0, "best": None}

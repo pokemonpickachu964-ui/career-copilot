@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Job } from "../api";
+import { applyHref } from "../applyLink";
 import { s } from "../strings";
 import { Badge } from "./ui";
 
@@ -40,6 +41,17 @@ export function JobCard({ job, showMatch = true }: { job: Job; showMatch?: boole
               {job.title}
             </Link>
             {job.is_sample ? <Badge tone="amber">{s.jobs.sample}</Badge> : <Badge tone="green">Live</Badge>}
+            {job.url && (
+              <a
+                className="text-xs font-semibold text-indigo-600 underline dark:text-indigo-400"
+                href={applyHref(job.id)}
+                target="_blank"
+                rel="noreferrer noopener"
+                title={job.url}
+              >
+                {s.job.original} ↗
+              </a>
+            )}
             {job.is_remote && <Badge tone="green">Remote</Badge>}
             {job.visa_sponsorship && <Badge tone="indigo">Visa</Badge>}
           </div>

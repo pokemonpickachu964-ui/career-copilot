@@ -1,7 +1,7 @@
 """Glue: resume -> matches (stored), ranking (computed per request)."""
 from collections import defaultdict
 
-from sqlalchemy import func, select
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models import Job, Match, Resume, User
@@ -47,9 +47,12 @@ def recompute_all(db: Session) -> int:
 
 
 def stale(db: Session, user: User) -> bool:
-    """True when this user's stored matches no longer cover every active job."""
-    active = db.scalar(select(func.count()).select_from(Job).where(Job.active.is_(True))) or 0
-    have = db.scalar(select(func.count()).select_from(Match).where(Match.user_id == user.id)) or 0
+    """True when the stored matches do not line up with the current set of active jobs.
+
+    Comparing ids, not counts: a feed refresh can swap every posting while leaving the count intact.
+    """
+    active = set(db.scalars(select(Job.id).where(Job.active.is_(True))).all())
+    have = set(db.scalars(select(Match.job_id).where(Match.user_id == user.id)).all())
     return active != have
 
 

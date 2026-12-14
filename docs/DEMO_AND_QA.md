@@ -26,8 +26,10 @@ project folder ready. Nothing else is needed — no keys, no Docker, no network 
 
 * `Settings` → shows the active ranker (XGBoost with NDCG@10 0.9458 on **synthetic** labels, or the
   weighted fallback) and the delete-my-data button.
-* `Matches` → the scope chips switch between **Real postings (503)**, **Sample data (60)** and everything;
-  live rows open the employer's own apply page.
+* `Matches` → the scope chips switch between **Real postings (503)**, **Sample data (60)** and everything.
+  Every live row has an **Apply on company site ↗** button that lands on the employer's own ATS page
+  (`GET /api/v1/jobs/{id}/apply` → 302), and the job page shows the full URL plus a copy button in case
+  the browser blocks the tab.
 * `Jobs` → tick **Real postings only** to see just the live feed; filter country = Germany, remote only; every card keeps its source, sample rows are labelled
   "Sample data", and only real ingested listings show an *Original posting* link.
 * `/api/docs` → the OpenAPI UI with 35 documented paths.
@@ -136,6 +138,7 @@ Collect real feedback and retrain weekly on it; add provider embeddings behind t
 | Jobs sync says "unreachable" | Sandbox has no outbound access | Expected: the seed data is what the demo uses |
 | `python run.py` prints "Server did not become healthy" | Port taken or install failed | Read the tail of `server.log`; `python run.py status`, then `stop` and start again |
 | A score looks low | Deliberate: the sample job set is a realistic spread | Show "Why this %" — the breakdown explains it |
+| Apply opens a blank tab | The employer's ATS blocked embedding; the job page always shows the raw URL and a **Copy link** button | Copy the URL into a normal browser tab — it is the same listing the 302 points at |
 | A live posting sits at 40% although the title fits | The feed publishes the role, not the description, so the % uses title + named skills + location. Open the posting — the note under the heading says exactly this |
 | `Settings → Real postings feed → Refresh` says unreachable | Only `github.com`/`api.github.com` is reachable from this sandbox | The bundled snapshot keeps the 503 postings working offline; refresh again from a normal network |
 | Sample job has no "Original posting" link | The 60 sample postings are synthetic demo data — there is no real listing behind them | Correct on purpose: a link would 404. Sync a real source in Settings → Sources and those rows do carry the original link |

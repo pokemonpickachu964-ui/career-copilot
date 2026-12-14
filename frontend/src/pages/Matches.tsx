@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, ApiError, Explain, Job, MatchSummary } from "../api";
+import { applyHref } from "../applyLink";
 import { JobCard } from "../components/JobCard";
 import { EmptyState, ErrorBox, Modal, ScoreRing, Spinner, Stat } from "../components/ui";
 import { s } from "../strings";
@@ -158,6 +159,11 @@ export default function Matches() {
               <Link className="btn-ghost text-xs" to={`/jobs/${job.id}`}>
                 {s.job.sideBySide}
               </Link>
+              {job.url && (
+                <a className="btn-primary text-xs" href={applyHref(job.id)} target="_blank" rel="noreferrer noopener">
+                  {s.job.applyOnSite} ↗
+                </a>
+              )}
               {typeof job.rank_score === "number" && (
                 <span className="chip-neutral">{s.matches.rank} {job.rank_score}</span>
               )}

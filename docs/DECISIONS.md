@@ -65,3 +65,10 @@ Small, deliberate choices made while building. One line each.
 - **Seeded sample postings stay.** They are the only ads with full descriptions, so they still carry the
   ATS/roadmap/what-if demos. Every surface labels the two sources and offers a filter (`real_only`,
   `sample_only`, `Real postings only`), and Matches opens on real postings when the feed is present.
+- **"Apply" is a server-side 302, not `window.open`.** Sandboxed preview frames, popup blockers and
+  mobile browsers silently drop JS-opened tabs, which is exactly how an "apply" link ends up doing
+  nothing. `GET /api/v1/jobs/{id}/apply` answers `302 Location: <employer listing>` and needs no
+  credentials, so a plain anchor lands on the company's own page. The job page also shows the full URL
+  with a copy button, and the application is still recorded in the tracker on click.
+- **Links are canonicalised.** Aggregator tracking (`utm_*`, `ref`, `embed`, …) is stripped from stored
+  and returned URLs, so the button goes to the employer's listing rather than a referral redirect.

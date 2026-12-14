@@ -102,6 +102,9 @@ experience, salary, pagination), `GET /matches`, `GET /jobs/{id}/explain`, `POST
 `POST /recruiter/jobs`, `GET /recruiter/jobs/{id}/candidates`, `POST /jobs/sync` (admin),
 `DELETE /account`.
 
+`GET /api/v1/jobs/{id}/apply` redirects (302) to the employer's own listing, with no auth required, so
+the Apply button works even when a popup would be blocked.
+
 Errors always look like `{"type", "title", "status", "detail"}`.
 
 Auth accepts the access token in `Authorization: Bearer <token>` (the contract) or in an

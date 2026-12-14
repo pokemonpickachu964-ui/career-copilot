@@ -2,6 +2,7 @@ import logging
 from datetime import datetime
 
 from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi.responses import RedirectResponse
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
@@ -27,6 +28,7 @@ def serialize(job: Job, match: Match | None = None) -> dict:
         posted_at=job.posted_at.isoformat() if isinstance(job.posted_at, datetime) else None,
         active=bool(job.active),
     ).model_dump()
+    data["host"] = links.host_of(data["url"])
     data["is_sample"] = job.source == "seed"
     data["is_live"] = job.source in LIVE_SOURCES
     data["detail_level"] = matching.detail_level(job)
@@ -88,6 +90,24 @@ def facets(db: Session = Depends(get_db), user: User = Depends(current_user)):
     sources = sorted({j.source for j in rows if j.source})
     return {"countries": countries, "sources": sources, "total": len(rows),
             "remote": sum(1 for j in rows if j.is_remote), "visa": sum(1 for j in rows if j.visa_sponsorship)}
+
+
+@router.get("/{job_id}/apply")
+def apply_redirect(job_id: int, db: Session = Depends(get_db)):
+    """Send the browser straight to the employer's own listing.
+
+    A plain anchor to this path works where `window.open` is blocked (sandboxed preview frames, popup
+    blockers, mobile browsers), because it is a normal same-origin navigation that answers with a 302.
+    """
+    job = db.get(Job, job_id)
+    if job is None or not job.active:
+        raise HTTPException(status_code=404, detail="This posting is no longer available")
+    target = links.clean_url(job.url)
+    if not target:
+        raise HTTPException(status_code=409, detail="This is a sample posting, so it has no external listing")
+    log.info("apply_redirect", extra={"extra_fields": {
+        "job_id": job.id, "host": links.host_of(target), "source": job.source}})
+    return RedirectResponse(target, status_code=302)
 
 
 @router.post("/sync")

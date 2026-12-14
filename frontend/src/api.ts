@@ -227,6 +227,7 @@ export interface Job {
   posted_at: string | null;
   is_sample: boolean;
   is_live: boolean;
+  host?: string;
   detail_level: "full" | "title";
   match_score?: number;
   matched_skills?: string[];

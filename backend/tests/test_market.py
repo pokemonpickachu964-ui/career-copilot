@@ -97,3 +97,20 @@ def test_market_is_seeded_and_filterable(client, auth):
     info = client.get("/api/v1/jobs/market/info", headers=auth).json()
     assert info["count"] > 0 and info["active_in_db"] > 0
     assert "github.com" in (info["feed"] or "")
+
+
+def test_apply_endpoint_redirects_to_the_employer_listing(client, auth):
+    live = client.get("/api/v1/jobs?limit=1&real_only=true", headers=auth).json()["items"][0]
+    assert live["url"].startswith("http")
+    assert "utm_" not in live["url"] and "ref=Simplify" not in live["url"]
+    assert live["host"] and live["host"] not in {"simplify.jobs", "example.com"}
+
+    # no credentials needed: the tab that opens must land on the posting, not on a login page
+    response = client.get(f"/api/v1/jobs/{live['id']}/apply", follow_redirects=False)
+    assert response.status_code == 302
+    assert response.headers["location"] == live["url"]
+
+    sample = client.get("/api/v1/jobs?limit=1&source=seed", headers=auth).json()["items"][0]
+    blocked = client.get(f"/api/v1/jobs/{sample['id']}/apply", follow_redirects=False)
+    assert blocked.status_code == 409
+    assert client.get("/api/v1/jobs/999999/apply", follow_redirects=False).status_code == 404
