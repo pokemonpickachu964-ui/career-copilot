@@ -343,7 +343,7 @@ Command, from the project root:
 ```
 $ cd backend && ../.venv/bin/python -m pytest -q
 .............................................                            [100%]
-45 passed in 5.16s
+45 passed in 5.84s
 ```
 
 Coverage by file:

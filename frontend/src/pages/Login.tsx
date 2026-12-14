@@ -23,9 +23,9 @@ export default function Login() {
     setBusy(true);
     setError("");
     try {
-      if (mode === "signin") await signIn(email, password);
-      else await signUp(name, email, password, role);
-      navigate(from ?? (role === "recruiter" ? "/recruiter" : "/resume"), { replace: true });
+      const signedIn = mode === "signin" ? await signIn(email, password) : await signUp(name, email, password, role);
+      const fallback = signedIn.role === "recruiter" ? "/recruiter" : signedIn.role === "admin" ? "/jobs" : "/resume";
+      navigate(from ?? fallback, { replace: true });
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Could not sign you in.");
     } finally {
@@ -37,8 +37,8 @@ export default function Login() {
     setBusy(true);
     setError("");
     try {
-      await demo(kind);
-      navigate(kind === "recruiter" ? "/recruiter" : "/matches", { replace: true });
+      const signedIn = await demo(kind);
+      navigate(signedIn.role === "recruiter" ? "/recruiter" : "/matches", { replace: true });
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Demo is unavailable right now.");
     } finally {

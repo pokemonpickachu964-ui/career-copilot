@@ -4,9 +4,9 @@ import { api, AuthResponse, Role, tokens, User } from "./api";
 interface AuthState {
   user: User | null;
   ready: boolean;
-  signIn: (email: string, password: string) => Promise<void>;
-  signUp: (name: string, email: string, password: string, role: Role) => Promise<void>;
-  demo: (role: Role) => Promise<void>;
+  signIn: (email: string, password: string) => Promise<User>;
+  signUp: (name: string, email: string, password: string, role: Role) => Promise<User>;
+  demo: (role: Role) => Promise<User>;
   signOut: () => void;
   refreshUser: () => Promise<void>;
   setUser: (user: User) => void;
@@ -21,6 +21,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const adopt = useCallback((response: AuthResponse) => {
     tokens.save(response.access_token, response.refresh_token);
     setUser(response.user);
+    return response.user;
   }, []);
 
   const refreshUser = useCallback(async () => {
