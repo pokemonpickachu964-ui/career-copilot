@@ -92,3 +92,14 @@ def test_jobs_never_return_placeholder_links(client, auth):
     assert page["items"]
     assert all(item["url"] == "" for item in page["items"] if item["is_sample"])
     assert all("example." not in item["url"] for item in page["items"])
+
+
+def test_spa_fallback_and_api_404(client):
+    """A deep link (no hash) still serves the app; API misses stay JSON 404s."""
+    index = client.get("/jobs/12")
+    assert index.status_code == 200
+    assert "<div id=\"root\"" in index.text
+    assert client.get("/favicon.ico").status_code == 200
+    api = client.get("/api/v1/nope")
+    assert api.status_code == 404
+    assert api.headers["content-type"].startswith("application/json")

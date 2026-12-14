@@ -8,6 +8,7 @@ from pathlib import Path
 from fastapi import FastAPI, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app import errors, logging_setup
 from app.config import DATA_DIR, settings
@@ -152,5 +153,26 @@ app.include_router(analytics.router, prefix="/api/v1")
 app.include_router(recruiter.router, prefix="/api/v1")
 
 DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+
+
+class WebFiles(StaticFiles):
+    """The built SPA plus two small conveniences: a real /favicon.ico and a deep-link fallback.
+
+    The router uses hash URLs, so `/jobs/12` is never a real server path — but a link without the hash
+    (or a bare favicon request) should still land on the app instead of a bare 404. API paths keep
+    their own JSON 404s.
+    """
+
+    async def get_response(self, path, scope):
+        if path in {"favicon.ico", "apple-touch-icon.png"}:
+            path = "icon.svg"
+        try:
+            return await super().get_response(path, scope)
+        except StarletteHTTPException as exc:
+            if exc.status_code != 404 or path.startswith("api/") or "." in Path(path).name:
+                raise
+            return await super().get_response("index.html", scope)
+
+
 if DIST.is_dir():
-    app.mount("/", StaticFiles(directory=DIST, html=True), name="web")
+    app.mount("/", WebFiles(directory=DIST, html=True), name="web")

@@ -86,3 +86,10 @@ Notes:
   effects; 270 -> 162 lines. Feed refresh remains available as `POST /api/v1/jobs/market/refresh`.
 - Footer: dropped "built for a university submission" and the FastAPI/React/scikit-learn trust line
   (its string key removed too). Docs updated to match - no removed UI referenced anywhere.
+
+### Preview resume check
+- Existing process inspected first (single uvicorn on 0.0.0.0:3000, pid 24879, tracked); it was serving
+  fine, so no restart was required to repair anything.
+- Two dead ends fixed while checking: `/favicon.ico` and hash-less deep links (`/jobs/1135`) returned 404
+  because `StaticFiles` only maps real files. `WebFiles` now serves `icon.svg` for favicon requests and
+  falls back to `index.html` for extension-less misses, while `/api/*` keeps its JSON 404s. Tests 58 -> 59.
