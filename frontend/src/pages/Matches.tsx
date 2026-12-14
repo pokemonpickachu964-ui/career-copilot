@@ -15,6 +15,7 @@ export default function Matches() {
   const [minScore, setMinScore] = useState(0);
   const [explain, setExplain] = useState<{ job: Job; data: Explain } | null>(null);
   const [explainError, setExplainError] = useState("");
+  const [ranker, setRanker] = useState<string>("weighted");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -35,6 +36,13 @@ export default function Matches() {
   useEffect(() => {
     void load();
   }, [load]);
+
+  useEffect(() => {
+    api
+      .meta()
+      .then((data) => setRanker(data.ranker?.active ?? "weighted"))
+      .catch(() => setRanker("weighted"));
+  }, []);
 
   async function openWhy(job: Job) {
     setExplainError("");
@@ -70,6 +78,11 @@ export default function Matches() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">{s.matches.title}</h1>
           <p className="muted mt-1">{s.matches.subtitle}</p>
+          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            {ranker === "xgboost"
+              ? "Ordered by an XGBoost rank:pairwise model (trained on synthetic feedback), so a 92% job can sit above a 100% one when it is fresher, better paid or closer to you."
+              : "Ordered by 0.85 × match + 0.07 × recency + 0.05 × salary fit + 0.03 × source trust."}
+          </p>
         </div>
         <div>
           <label className="label" htmlFor="min-score">

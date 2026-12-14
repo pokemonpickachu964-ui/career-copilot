@@ -300,6 +300,10 @@ source_trust = {seed 0.70, adzuna/jsearch 0.80, arbeitnow 0.85, remotive 0.90, r
 `salary_fit` uses the median midpoint of active jobs in the same country and currency because the
 specified schema has no candidate salary expectation (recorded in `DECISIONS.md`).
 
+Because the ML ranker learns a broader notion of relevance, a 92.1% job can outrank a 100% one when
+it is a better overall bet (visa sponsorship, freshness, salary). The Matches screen states which
+ranker is active so the ordering is never unexplained.
+
 ### 6.6 Gap advisor (retrieve → generate)
 
 1. **Retrieve:** score every job against the target role text
@@ -361,13 +365,12 @@ Measured locally on the sample data (demo job seeker, Aarav Sharma):
 
 | Metric | Value |
 | --- | --- |
-| ATS score, sample resume | **73.2 / 100** (keywords 11.2/30, impact 20/20, verbs 15/15, format 12/20, contact 15/15) |
-| ATS score, weak sample resume | **22.0 / 100** |
-| Best match | **86.1%** — Backend Engineer (Python), Nimbus Payments, India |
-| Next matches | 69.0% (UAE), 68.4% (Germany), 59.7% (US senior) |
-| Jobs above 70% | 1 of 60 (a deliberately realistic spread) |
-| Roadmap, "Backend Engineer" | 20 ads analysed, missing: Linux (40%), Go/React/TypeScript (15%) |
-| Upload + parse + 60-job rematch | ~456 ms |
+| ATS score, sample resumes | **73.2 / 100** (backend: keywords 11.2/30, impact 20/20, verbs 15/15, format 12/20, contact 15/15), **71.0** (data analyst), **23.6** (fresher with no numbers) |
+| Match distribution, 60 ads | best **100.0%**, average **51.6%**, median **50.8%**, 5 above 70%, 32 above 50% |
+| Top 5 | 100.0 Backend Engineer (Python) · Nimbus Payments, India; 92.1 Backend Engineer (Python) · Nordwind, Germany; 90.4 Backend Engineer · Sahil Gulf Tech, UAE; 84.2 Senior Backend Engineer · Harbor Labs, USA; 67.0 Full Stack Engineer · Copper Stack, USA |
+| Raw TF-IDF cosines | 0.602 (top match), 0.301 (4th), 0.012–0.015 (design/security roles); only 3 of 60 reach the 0.30 saturation point |
+| Roadmap, "Backend Engineer" | 20 ads analysed, missing: Linux (40%), Go (15%), React (15%), TypeScript (15%); estimated average gain +4.1% |
+| Upload + parse + 60-job rematch | ~450 ms |
 
 ---
 

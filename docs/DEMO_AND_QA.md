@@ -14,7 +14,7 @@ project folder ready. Nothing else is needed — no keys, no Docker, no network 
 | --- | --- | --- | --- |
 | 0:00–0:30 | Landing page | "One upload feeds three products: ATS score, ranked jobs, gap roadmap." | Live status card: API healthy, 60 jobs, 151 skills, resumes parsed. Three product cards, "Try the demo". |
 | 0:30–0:50 | Click **Try the demo** | "This signs into a seeded job seeker: Aarav Sharma, backend engineer, 2 years." | Redirects to *Matches* with a ranked list. |
-| 0:50–1:30 | Matches page | "Not a black box: 86.1% for the Bengaluru backend job, 69% for the UAE one — the 15% difference is location and text similarity." | Score rings, matched/missing chips, four stats, "Why this %" button. |
+| 0:50–1:30 | Matches page | "Not a black box: 100% for the Bengaluru backend job, 92.1% for the Berlin one, 90.4% for the UAE one. The order also weighs freshness, salary fit and source trust — the line under the title says so." | Score rings, matched/missing chips, four stats, "Why this %" button. |
 | 1:30–2:00 | Click **Why this %** on the top card | "Here are the exact points: semantic 35% weight, skills 25%, experience 15%, education 15%, location 10%." | Modal with points per component and the gap list. |
 | 2:00–2:40 | Open the job, show the split view | "Resume on the left, job description on the right, and this is a real match, not a keyword count." | Two-column layout with skill chips highlighted by match. |
 | 2:40–3:20 | **Resume → ATS report** | "73.2 out of 100. Keywords lose the most because the backend ads ask for Linux and Go; impact and verbs are full marks." | Score ring, five bars, keyword chips, fix list with point values, then the **What the ATS sees** tab. |
@@ -32,6 +32,13 @@ project folder ready. Nothing else is needed — no keys, no Docker, no network 
 ---
 
 ## B. Fifteen likely questions, with answers that match the code
+
+**0. Why is a 92.1% job above a 100% one?**
+The match % answers "how well does this ad fit my resume"; the list is ordered by the ranker, which
+also weighs freshness (7%), salary fit (5%) and source trust (3%) — and, when the optional XGBoost
+model is active, by a learned blend. The line under the page title names the active ranker, and the
+"rank score" chip on each card shows the combined number. Sort by match if you want pure fit: the
+stat card and the minimum-match slider do that.
 
 **1. Is the match score a real ML model or a formula?**
 Both are available. The default is a documented formula — `100 × (0.35·semantic + 0.25·skill +
