@@ -174,7 +174,7 @@ def build_jobs() -> list[dict]:
             "skills": skills,
             "min_exp_years": float(years),
             "education": education,
-            "url": f"https://example.com/sample-jobs/{index:03d}",
+            "url": "",  # synthetic sample posting: there is no real listing to link to
             "posted_at": now - timedelta(days=days_ago),
             "active": True,
         })

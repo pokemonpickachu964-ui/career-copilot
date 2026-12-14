@@ -85,3 +85,10 @@ def test_expired_or_bad_token_is_a_clean_401(client):
     missing = client.get("/api/v1/matches")
     assert missing.status_code == 401
     assert missing.json()["detail"] == "Sign in to continue"
+
+
+def test_jobs_never_return_placeholder_links(client, auth):
+    page = client.get("/api/v1/jobs?limit=100", headers=auth).json()
+    assert page["items"]
+    assert all(item["url"] == "" for item in page["items"] if item["is_sample"])
+    assert all("example." not in item["url"] for item in page["items"])

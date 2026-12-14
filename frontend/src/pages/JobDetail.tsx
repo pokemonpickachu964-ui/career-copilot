@@ -73,7 +73,7 @@ export default function JobDetail() {
             {job.is_sample && <Badge tone="amber">{s.jobs.sample}</Badge>}
             {job.is_remote && <Badge tone="green">Remote</Badge>}
             {job.visa_sponsorship && <Badge tone="indigo">Visa sponsorship</Badge>}
-            <Badge>Source: {job.source}</Badge>
+            <Badge>{job.is_sample ? "Sample data" : `Source: ${job.source}`}</Badge>
             <Badge>{job.min_exp_years} yrs+</Badge>
             {job.education && <Badge>{job.education}</Badge>}
           </div>
@@ -88,10 +88,12 @@ export default function JobDetail() {
               {s.job.apply}
             </button>
           </div>
-          {job.url && (
+          {/^https?:\/\//i.test(job.url) ? (
             <a className="text-xs font-semibold text-indigo-600 underline dark:text-indigo-400" href={job.url} target="_blank" rel="noreferrer noopener">
-              {s.job.original}
+              {s.job.original} ↗
             </a>
+          ) : (
+            <p className="max-w-[15rem] text-right text-xs text-slate-500 dark:text-slate-400">{s.job.sampleOnly}</p>
           )}
         </div>
       </header>

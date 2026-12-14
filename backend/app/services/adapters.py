@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 from app.config import settings
 from app.models import Job
 from app.services import skilldict
+from app.services.links import clean_url
 
 log = logging.getLogger("careercopilot.adapters")
 TIMEOUT = 8.0
@@ -30,22 +31,24 @@ def _dt(value: str | None):
         return datetime.now(timezone.utc)
 
 
+def remotive_row(item: dict) -> dict:
+    """Map one Remotive payload item to a Job row (kept separate so it is testable offline)."""
+    jd = clean_html(item.get("description", ""))
+    return {
+        "source": "remotive", "source_id": str(item.get("id")),
+        "title": item.get("title", "")[:290], "company": (item.get("company_name") or "")[:290],
+        "location": (item.get("candidate_required_location") or "Remote")[:190],
+        "country": "Remote", "is_remote": True, "visa_sponsorship": False,
+        "currency": "", "jd_text": jd,
+        "skills": skilldict.extract(jd), "min_exp_years": 0.0, "education": "",
+        "url": clean_url(item.get("url")), "posted_at": _dt(item.get("publication_date")), "active": True,
+    }
+
+
 def fetch_remotive(limit: int = 30) -> list[dict]:
     response = httpx.get("https://remotive.com/api/remote-jobs", params={"limit": limit}, timeout=TIMEOUT)
     response.raise_for_status()
-    jobs = []
-    for item in response.json().get("jobs", [])[:limit]:
-        jd = clean_html(item.get("description", ""))
-        jobs.append({
-            "source": "remotive", "source_id": str(item.get("id")),
-            "title": item.get("title", "")[:290], "company": (item.get("company_name") or "")[:290],
-            "location": (item.get("candidate_required_location") or "Remote")[:190],
-            "country": "Remote", "is_remote": True, "visa_sponsorship": False,
-            "currency": "", "jd_text": jd,
-            "skills": skilldict.extract(jd), "min_exp_years": 0.0, "education": "",
-            "url": item.get("url", ""), "posted_at": _dt(item.get("publication_date")), "active": True,
-        })
-    return jobs
+    return [remotive_row(item) for item in response.json().get("jobs", [])[:limit]]
 
 
 def fetch_arbeitnow(limit: int = 30) -> list[dict]:
@@ -62,7 +65,7 @@ def fetch_arbeitnow(limit: int = 30) -> list[dict]:
             "is_remote": bool(item.get("remote")), "visa_sponsorship": False,
             "currency": "EUR", "jd_text": jd,
             "skills": skilldict.extract(jd) or (item.get("tags") or [])[:8],
-            "min_exp_years": 0.0, "education": "", "url": item.get("url", ""),
+            "min_exp_years": 0.0, "education": "", "url": clean_url(item.get("url")),
             "posted_at": datetime.fromtimestamp(item.get("created_at", 0) or 0, tz=timezone.utc),
             "active": True,
         })
@@ -86,7 +89,7 @@ def fetch_adzuna(query: str = "software engineer", country: str = "in", limit: i
             "country": country.upper(), "is_remote": "remote" in jd.lower(), "visa_sponsorship": False,
             "salary_min": item.get("salary_min"), "salary_max": item.get("salary_max"), "currency": "",
             "jd_text": jd, "skills": skilldict.extract(jd), "min_exp_years": 0.0, "education": "",
-            "url": item.get("redirect_url", ""), "posted_at": _dt(item.get("created")), "active": True,
+            "url": clean_url(item.get("redirect_url")), "posted_at": _dt(item.get("created")), "active": True,
         })
     return jobs
 
@@ -109,7 +112,7 @@ def fetch_jsearch(query: str = "software engineer in India") -> list[dict]:
             "country": item.get("job_country") or "", "is_remote": bool(item.get("job_is_remote")),
             "visa_sponsorship": False, "currency": item.get("job_salary_currency") or "",
             "jd_text": jd, "skills": skilldict.extract(jd), "min_exp_years": 0.0, "education": "",
-            "url": item.get("job_apply_link", ""),
+            "url": clean_url(item.get("job_apply_link")),
             "posted_at": datetime.fromtimestamp(item.get("job_posted_at_timestamp") or 0, tz=timezone.utc),
             "active": True,
         })

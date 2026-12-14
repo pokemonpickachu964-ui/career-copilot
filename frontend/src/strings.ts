@@ -131,7 +131,7 @@ export const s = {
 
   jobs: {
     title: "All jobs",
-    subtitle: "Sample data plus any sources you sync. Always shows the source and the original link.",
+    subtitle: "Sample postings plus any sources you sync. Real listings link out to the original posting.",
     search: "Search role or keyword",
     country: "Country",
     remote: "Remote only",
@@ -161,6 +161,7 @@ export const s = {
     apply: "Track application",
     saved: "In tracker",
     original: "Original posting",
+    sampleOnly: "Sample posting — generated demo data, no external listing",
     posted: "Posted",
   },
 

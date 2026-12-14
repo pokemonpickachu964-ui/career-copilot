@@ -9,7 +9,7 @@ from app.auth import current_user, require_role
 from app.db import get_db
 from app.models import Job, Match, User
 from app.schemas import JobOut
-from app.services import engine
+from app.services import engine, links
 
 router = APIRouter(prefix="/jobs", tags=["jobs"])
 log = logging.getLogger("careercopilot.jobs")
@@ -21,7 +21,8 @@ def serialize(job: Job, match: Match | None = None) -> dict:
         location=job.location, country=job.country, is_remote=bool(job.is_remote),
         visa_sponsorship=bool(job.visa_sponsorship), salary_min=job.salary_min, salary_max=job.salary_max,
         currency=job.currency or "", jd_text=job.jd_text or "", skills=job.skills or [],
-        min_exp_years=job.min_exp_years or 0.0, education=job.education or "", url=job.url or "",
+        min_exp_years=job.min_exp_years or 0.0, education=job.education or "",
+        url=links.clean_url(job.url),
         posted_at=job.posted_at.isoformat() if isinstance(job.posted_at, datetime) else None,
         active=bool(job.active),
     ).model_dump()

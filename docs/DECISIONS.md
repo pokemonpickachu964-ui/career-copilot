@@ -41,3 +41,9 @@ Small, deliberate choices made while building. One line each.
   Authorization header would otherwise make every signed-in page look unauthenticated.
 - **401s are logged with the reason and header presence** (`auth_missing` / `auth_rejected`), never
   the token itself, so this class of bug is diagnosable from `server.log` next time.
+- **Synthetic sample jobs have no outbound link.** They are generated rows, so an "Original posting"
+  link would be a dead URL. Seeded jobs store an empty `url`, the job page shows "sample posting —
+  generated demo data" instead of a link, and the list tags the row "Sample data". Real sources
+  (Remotive, Arbeitnow, Adzuna, JSearch, recruiter posts) keep their real link; `services/links.clean_url`
+  drops anything that is not a plain http(s) URL, on ingest and on serialisation, and startup clears
+  placeholders left by older builds.

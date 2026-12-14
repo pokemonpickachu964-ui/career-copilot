@@ -88,7 +88,11 @@ Key decisions:
 * **Interfaces, not magic.** `Embedder` and `Ranker` are small classes, so TF-IDF can be swapped for
   provider embeddings and the weighted ranker for XGBoost without touching routers.
 * **Honest data.** 60 seeded jobs are badged "Sample"; real postings only appear when a user triggers
-  `POST /api/v1/jobs/sync`, and every card keeps its source name and original link.
+  `POST /api/v1/jobs/sync`, and every real card keeps its source name and original link. The 60 seeded
+  postings are synthetic, so they carry no outbound link at all: the job page says so ("sample posting —
+  generated demo data") and the list tags them "Sample data". Blanking bad links is enforced twice —
+  `services/links.clean_url` on the way in and out of the API, plus a startup sweep that clears any
+  placeholder URL an older build left in the database.
 
 ### Data model (ER)
 

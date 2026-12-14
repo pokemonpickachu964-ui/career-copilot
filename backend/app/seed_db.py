@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from app.auth import hash_password
 from app.models import Job, Resume, Skill, User
 from app.services import parser, textract
+from app.services.links import is_external_url
 from app.services.resume_files import ensure_sample_resumes
 from seed.jobs import build_jobs
 from seed.resumes import DEMO_ACCOUNTS, SAMPLE_CANDIDATES
@@ -48,6 +49,16 @@ def seed_jobs(db: Session) -> int:
             for field, value in data.items():
                 setattr(row, field, value)
     db.commit()
+    # Older builds stored example.com placeholders; strip anything that is not a real listing so the
+    # UI never shows a dead "original posting" link.
+    stale = 0
+    for job in db.scalars(select(Job).where(Job.url != "")).all():
+        if not is_external_url(job.url):
+            job.url = ""
+            stale += 1
+    if stale:
+        db.commit()
+        log.info("cleared_placeholder_urls", extra={"extra_fields": {"count": stale}})
     return added
 
 

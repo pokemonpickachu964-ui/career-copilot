@@ -53,3 +53,10 @@ Notes:
 - [x] docs/PROJECT_REPORT.md (abstract → future scope, Mermaid architecture + ER, real output)
 - [x] docs/DEMO_AND_QA.md (5-minute script + 15 Q&A that match the code)
 - [x] careercopilot.zip built and offered for download; branch pushed to origin
+
+### Follow-up fixes after review
+- Demo sign-in loop (`401 → refresh 200 → 401`): tokens are now memory-first, refresh is single-flight and
+  retried once, then the session ends with a notice. Server also accepts `X-Access-Token`. 51 tests green.
+- Jobs page "Original posting" link: seeded sample postings are synthetic, so they no longer carry a
+  placeholder `example.com` URL. Real ingested listings keep theirs; `services/links.py` sanitises both
+  directions and startup sweeps old placeholders out of the database.
