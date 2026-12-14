@@ -18,9 +18,48 @@ No Docker, no external database, no API keys required.
 | Module | What you get |
 | --- | --- |
 | **ATS Resume Analyzer** | A score out of 100 in five explainable parts (keywords 30, quantified achievements 20, action verbs 15, parseability 20, contact/sections 15), a line-level fix list with the points each fix is worth, and a plain-text "what the ATS sees" view. |
-| **Job Match Engine** | 60 sample jobs ranked by a personal match %: 0.35 semantic + 0.25 skills + 0.15 experience + 0.15 education + 0.10 location, then ordered by 0.85 match + 0.07 recency + 0.05 salary fit + 0.03 source trust. Every % has a "why this %" breakdown. |
+| **Job Match Engine** | 503 live postings + 60 sample ads ranked by a personal match %: 0.35 semantic + 0.25 skills + 0.15 experience + 0.15 education + 0.10 location, then ordered by 0.85 match + 0.07 recency + 0.05 salary fit + 0.03 source trust. Every % has a "why this %" breakdown. |
 | **Gap Advisor** | Reads the top 20 ads for a target role, counts skill prevalence, keeps what you lack, and returns a week-by-week roadmap with official documentation links and a practice project. The what-if simulator shows the match you gain per skill. |
 | **Tracker + Recruiter** | A Kanban tracker (drag and drop, plus a dropdown for touch/keyboard), feedback events, analytics charts, and a recruiter portal that ranks candidates against a posted job. |
+
+---
+
+## Project summary
+
+Everything a reviewer used to find in **Settings → About this build** and **Settings → Real postings
+feed** is documented here instead of in the app. The same values are available at runtime from
+`GET /api/meta` (no auth).
+
+### Real postings feed
+
+| | |
+| --- | --- |
+| Source | [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) — employer links collected by a community project, rebuilt daily |
+| Licence | MIT |
+| Snapshot in this build | **503 open postings**, 278 employers, commit `e25539bd96`, fetched `2026-12-14T10:41:19Z` |
+| Stored in | `backend/seed/market_jobs.json` (committed, so the app runs with no network) |
+| Refresh | `POST /api/v1/jobs/market/refresh` (auth required) or `python scripts/fetch_market_jobs.py` |
+| Apply | `GET /api/v1/jobs/{id}/apply` → `302` to the employer's own ATS page; tracking parameters are stripped |
+| Matching | The feed publishes role, employer, location and link — not the description. Those rows are `detail_level: "title"`, scored on semantic + skills + location only, with the experience/education weights dropped rather than inventing requirements |
+| Housekeeping | Rows the feed stops listing are retired (`active = false`) on the next refresh; they are never deleted, so tracker history stays intact |
+
+The 60 synthetic ads stay for the scripted demo because they are the only postings with a full
+description (which the ATS, roadmap and what-if demos need). Every surface labels which source a row
+came from.
+
+### Build details
+
+| | |
+| --- | --- |
+| Version | `1.0.0` |
+| Embeddings | `tfidf` (TF-IDF over resume + job documents; cosine ≥ 0.30 counts as a full semantic match). Provider embeddings only if `EMBEDDING_MODEL` + an LLM key are set |
+| LLM wording | off — roadmap text comes from templates; with `LLM_BASE_URL`/`LLM_API_KEY`/`LLM_MODEL` the model rewrites the same validated JSON, and any failure falls back to templates |
+| Match formula | 0.35 semantic + 0.25 skills + 0.15 experience + 0.15 education + 0.10 location |
+| Rank formula (fallback) | 0.85 match + 0.07 recency + 0.05 salary fit + 0.03 source trust |
+| Ranker | active: `XGBoost XGBRanker(rank:pairwise)`, 14 features, NDCG@10 **0.9458** vs **0.9274** for the weighted baseline |
+| Ranker caveat | labels include synthetic generator rows (`"synthetic": true` in `/api/meta`) because the feedback table is small on a fresh install, so NDCG@10 is a pipeline check, not a production quality claim |
+| ATS maxima | keywords 30, quantified impact 20, action verbs 15, parseability 20, contact/sections 15 |
+| Tests | 59 (parser, ATS, skill boundaries, matching, ranker, gap advisor, simulator, API smoke, role checks, one end-to-end journey) |
 
 ---
 
@@ -52,7 +91,8 @@ python run.py stop     # stops only the server this folder started
 ### First look
 
 1. Open `http://localhost:<port>` → click **Try the demo** (job seeker) or **Demo recruiter**.
-2. The job seeker demo already has a parsed resume, 60 ranked jobs, a roadmap and some tracker cards.
+2. The job seeker demo already has a parsed resume, 563 ranked jobs (503 live + 60 sample), a roadmap
+   and some tracker cards.
 
 ### Demo accounts
 
@@ -121,7 +161,7 @@ localStorage only to survive a reload, so a stale cached token can never win ove
 cd backend && ../.venv/bin/python -m pytest -q
 ```
 
-45 tests: parser, ATS, skill boundaries (C vs C++ vs C#, Java vs JavaScript, R vs R&D,
+59 tests: parser, ATS, skill boundaries (C vs C++ vs C#, Java vs JavaScript, R vs R&D,
 Go vs "ready to go", `Node.js.`), match score, ranker, gap advisor, simulator, API smoke tests,
 role checks, and one end-to-end journey (register → upload → ATS → matches → roadmap → simulate →
 application → delete account).
@@ -168,13 +208,16 @@ as such everywhere). The weighted ranker remains the fallback if xgboost is abse
 run.py                     launcher: serve / start / stop / status
 backend/app/               main.py, config.py, db.py, models.py, schemas.py, auth.py, errors.py
 backend/app/routers/       auth, resumes, jobs, matches, gap, applications, analytics, recruiter
-backend/app/services/      parser, ats, matching, gap, embed, adapters, llm, engine, textract
-backend/seed/              skills, jobs, courses, sample resumes (+ generated PDFs, 10 test JDs)
-backend/tests/             45 tests
+backend/app/services/      parser, ats, matching, gap, embed, adapters, llm, engine, textract,
+                           links, market + market_feed, report, ranker_ml
+backend/seed/              skills, jobs, courses, sample resumes (+ PDFs, 10 test JDs),
+                           market_jobs.json (503 live postings)
+backend/tests/             59 tests
 frontend/src/              React 18 + TS strict + Tailwind, HashRouter, Recharts
 frontend/dist/             committed build (a laptop needs only Python)
 docs/                      PROJECT_REPORT.md, DEMO_AND_QA.md, DECISIONS.md, BACKLOG.md
 scripts/make_zip.py        builds careercopilot.zip without caches, databases or secrets
+scripts/fetch_market_jobs.py  refreshes the live-postings snapshot from the public feed
 ```
 
 ## Honest scope notes
