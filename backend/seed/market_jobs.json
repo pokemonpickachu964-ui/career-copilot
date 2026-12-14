@@ -1,0 +1,4689 @@
+{
+ "source": "simplify-newgrad",
+ "feed": "https://github.com/SimplifyJobs/New-Grad-Positions",
+ "file": "README.md",
+ "license": "MIT",
+ "commit": "e25539bd96bb0e7f3364d61223f3511d7bde00f1",
+ "fetched_at": "2026-12-14T10:41:19+00:00",
+ "note": "Real postings from the community-maintained SimplifyJobs list; nothing generated.",
+ "count": 503,
+ "jobs": [
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Electrical Hardware Engineer 1",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966?utm_source=Simplify&ref=Simplify",
+   "age_days": 1,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Application Software Engineer New Grad Intern",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "Alarm.com",
+   "title": "Software Engineer 1 \u2013 Android",
+   "location": "Tysons, VA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": [
+    "Android"
+   ]
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer - University of Dayton",
+   "location": "Seattle, WA Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer",
+   "location": "Seattle, WA Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer",
+   "location": "Seattle, WA Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer",
+   "location": "Seattle, WA Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer - NC State Spring 2027",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": [
+    "Spring Boot"
+   ]
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer - Mines Spring 2027",
+   "location": "Seattle, WA Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": [
+    "Spring Boot"
+   ]
+  },
+  {
+   "company": "Zotec Partners",
+   "title": "Software Engineer 1",
+   "location": "Carmel, IN",
+   "country": "United States",
+   "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software",
+   "location": "Hawthorne, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?utm_source=Simplify&ref=Simplify",
+   "age_days": 2,
+   "skills": []
+  },
+  {
+   "company": "Trinzic",
+   "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 3,
+   "skills": [
+    "Computer Vision"
+   ]
+  },
+  {
+   "company": "Cybernetic Labs",
+   "title": "Software Engineer New Grad - Product",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 3,
+   "skills": []
+  },
+  {
+   "company": "Roblox",
+   "title": "Data Scientist PhD Early Career - Economy \ud83c\udf93",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556&utm_source=Simplify&ref=Simplify",
+   "age_days": 3,
+   "skills": []
+  },
+  {
+   "company": "Duly Health and Care",
+   "title": "Data Engineer 1",
+   "location": "Downers Grove, IL",
+   "country": "United States",
+   "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990?utm_source=Simplify&ref=Simplify",
+   "age_days": 3,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Gauntlet Networks",
+   "title": "Quant Developer \u2013 Early Career",
+   "location": "6 locations SF LA Remote in USA NYC Remote in Canada United States",
+   "country": "Remote",
+   "url": "https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 3,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Application Software Engineer 1",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466?utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "Kaluza",
+   "title": "Software Engineer 1-2 - C2 Pipeline",
+   "location": "Bristol, UK",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "AgentDynamics",
+   "title": "Forward Deployed Software Engineer \u2013 Early Career",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Forward Deployed Engineer \u2013 Software Engineer Early Career",
+   "location": "Seattle, WA Arlington County, Arlington, VA",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027?utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Research Scientist New Grad - Advanced Packaging \ud83c\udf93",
+   "location": "Santa Clara, CA United States",
+   "country": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378?utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "General Dynamics Mission Systems",
+   "title": "Software Engineer Entry Level for Crypto and Cross Domain Solutions",
+   "location": "Scottsdale, AZ",
+   "country": "United States",
+   "url": "https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 4,
+   "skills": []
+  },
+  {
+   "company": "Western Alliance",
+   "title": "Software Engineer 1",
+   "location": "Columbus, OH",
+   "country": "United States",
+   "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "CTG",
+   "title": "Junior Software Developer",
+   "location": "Dallas, TX Virginia",
+   "country": "",
+   "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Pathward",
+   "title": "Software Engineer 1",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "GRVTY",
+   "title": "Junior Software Engineer",
+   "location": "Sterling, VA Denver, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/grvty/jobs/4540894009?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "NewsBreak",
+   "title": "Data Infrastructure Engineer New Grad",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735078006?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Tandem Diabetes Care",
+   "title": "Analytics Engineer 1",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Analytics-Engineer-I_JR101768?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "Amentum",
+   "title": "Geophysical Analyst - Junior",
+   "location": "Dahlgren, VA",
+   "country": "United States",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Geophysical-Analyst--Jr_R0177546?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Research Scientist New Grad - Multiple Teams \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7716613823698241797/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Thorlabs",
+   "title": "Analytics Engineer 1",
+   "location": "Lafayette, CO Newton, NJ",
+   "country": "United States",
+   "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "Microchip Technology",
+   "title": "Junior Embedded Software Engineer",
+   "location": "Whiteley, UK",
+   "country": "",
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Junior-Embedded-Software-Engineer_R5160-26-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Life Fitness",
+   "title": "Software Engineer 1",
+   "location": "Schaumburg, IL",
+   "country": "United States",
+   "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Quantum Space",
+   "title": "Flight Software Engineer 1",
+   "location": "Rockville, MD Hawthorne, CA Tulsa, OK",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Rocket Lab Corporation",
+   "title": "Flight Software Engineer 1",
+   "location": "Littleton, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003?utm_source=Simplify&ref=Simplify",
+   "age_days": 5,
+   "skills": []
+  },
+  {
+   "company": "Nike",
+   "title": "Software Engineer 1",
+   "location": "Beaverton, OR",
+   "country": "United States",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294?utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer 1 - Backend - Edge Traffic",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003?utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": []
+  },
+  {
+   "company": "Built Technologies",
+   "title": "Software Engineer 1 - Internal Tooling",
+   "location": "Nashville, TN",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005?utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": []
+  },
+  {
+   "company": "Remarcable",
+   "title": "Associate Analytics Engineer 1",
+   "location": "Vancouver, BC, Canada",
+   "country": "Canada",
+   "url": "https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "Armstrong World Industries",
+   "title": "Junior Data Analyst",
+   "location": "Lancaster, PA",
+   "country": "United States",
+   "url": "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": []
+  },
+  {
+   "company": "Motorola Solutions",
+   "title": "Entry Level Software Engineer",
+   "location": "Chicago, IL Schaumburg, IL",
+   "country": "United States",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668?utm_source=Simplify&ref=Simplify",
+   "age_days": 6,
+   "skills": []
+  },
+  {
+   "company": "Machina Cognita Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Carlsbad, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Machina Cognita Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Northern Virginia, VA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Machina Cognita Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Lafayette, IN",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Everfox",
+   "title": "Software Engineer 1",
+   "location": "Richardson, TX",
+   "country": "United States",
+   "url": "https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Machina Cognita Technologies",
+   "title": "Junior Machine Learning Engineer",
+   "location": "Carlsbad, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Micron Technology",
+   "title": "Product Architecture Engineer New Grad",
+   "location": "San Jose, CA Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Product-Architecture_JR117939?utm_source=Simplify&ref=Simplify",
+   "age_days": 7,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer 1 - Backend",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003?utm_source=Simplify&ref=Simplify",
+   "age_days": 9,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer 1 - Backend",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003?utm_source=Simplify&ref=Simplify",
+   "age_days": 9,
+   "skills": []
+  },
+  {
+   "company": "WOOD Consulting Services",
+   "title": "Software Engineer 0",
+   "location": "Fort Meade, MD",
+   "country": "United States",
+   "url": "https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Nike",
+   "title": "Software Engineer 1 - CP&I",
+   "location": "Beaverton, OR",
+   "country": "United States",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "General Motors",
+   "title": "Software Engineer AV HIL Platform and Services \u2013 Early Career",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Applied Materials",
+   "title": "Software Engineer New Grad - BS/MS Degree",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Software Engineer New Grad Intern - Undergrad - Full-Time",
+   "location": "Nashville, TN",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Software Engineer 1",
+   "location": "Long Beach, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/relativity/jobs/8969954002?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Invesco",
+   "title": "Early Career Analyst - Real Estate - Data Science",
+   "location": "Dallas, TX",
+   "country": "United States",
+   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "Invesco",
+   "title": "Early Career Analyst - Real Estate - Data Science",
+   "location": "Dallas, TX",
+   "country": "United States",
+   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "CACI",
+   "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+   "location": "Houston, TX",
+   "country": "United States",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800?utm_source=Simplify&ref=Simplify",
+   "age_days": 10,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "AI and Quant Devtech Engineer New Grad \ud83c\udf93",
+   "location": "California NYC",
+   "country": "",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "Red Arch Solutions",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1",
+   "location": "Olathe, KS",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "BCBST",
+   "title": "Associate Data Engineer 1",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "DataVisor",
+   "title": "Data Scientist Entry Level - LLMs for Fraud Detection \ud83c\udf93",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "Rothesay",
+   "title": "Quantitative Credit Risk Trader New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "HPR (Hyannis Port Research)",
+   "title": "FPGA Design & Verification Engineer 1",
+   "location": "Needham, MA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003?utm_source=Simplify&ref=Simplify",
+   "age_days": 11,
+   "skills": []
+  },
+  {
+   "company": "Intuit",
+   "title": "Software Engineer 1 Mobile Developer - Native iOS",
+   "location": "Toronto, ON, Canada",
+   "country": "Canada",
+   "url": "https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": [
+    "iOS"
+   ]
+  },
+  {
+   "company": "Gruve",
+   "title": "Junior Full Stack Developer",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://gruve.ai/careers/?gh_jid=5496553008&utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Sparksoft",
+   "title": "Junior Software Engineer",
+   "location": "Columbia, MD",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Machine Learning Engineer New Grad \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "title": "Research Scientist/Engineer New Grad \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Research Scientist/Engineer New Grad \ud83c\udf93",
+   "location": "SF",
+   "country": "",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "NewsBreak",
+   "title": "Data Infrastructure Engineer New Grad",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4728809006?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Resultant",
+   "title": "Junior Data Engineer - Databricks",
+   "location": "Indianapolis, IN",
+   "country": "India",
+   "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Booz Allen",
+   "title": "Data Scientist Junior \ud83c\udf93",
+   "location": "Quantico, VA Stafford, VA",
+   "country": "United States",
+   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Associate Software Engineer 1 - CDS - Engine System Software",
+   "location": "East Hartford, CT",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Microchip Technology",
+   "title": "Engineer 1 - Product - Analog IC",
+   "location": "Reading, PA",
+   "country": "United States",
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/PA---Reading/Engineer-I-Product--Analog-IC-_R4727-26?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "TE Connectivity",
+   "title": "R&D/Product DVL Engineer 1 New Grad",
+   "location": "Carpinteria, CA",
+   "country": "United States",
+   "url": "https://careers.te.com/job/CARPINTERIA-R&DPRODUCT-DVL-ENGINEER-I-CA-93013/1454972500/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Verkada",
+   "title": "Embedded Software Engineer New Grad",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007?utm_source=Simplify&ref=Simplify",
+   "age_days": 12,
+   "skills": []
+  },
+  {
+   "company": "Meyer Distributing",
+   "title": "Junior Full Stack Developer",
+   "location": "Indianapolis, IN",
+   "country": "India",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129?utm_source=Simplify&ref=Simplify",
+   "age_days": 13,
+   "skills": []
+  },
+  {
+   "company": "Scout AI",
+   "title": "Software Engineer New Grad - Agent Harnessing",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 13,
+   "skills": []
+  },
+  {
+   "company": "Ernst & Young",
+   "title": "Junior Consultant - Enterprise Risk Quantification \ud83c\udf93",
+   "location": "Montreal, QC, Canada",
+   "country": "Canada",
+   "url": "https://careers.ey.com/ey/job/Montr%C3%A9al-Consultant%28e%29-junior-Mod%C3%A9lisation-quantitative%2C-Risque-et-Finance-Enterprise-Risk-Quantification-Qu%C3%A9b-H3A-0A8/1461955833/?utm_source=Simplify&ref=Simplify",
+   "age_days": 13,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Mission Modeling Analyst New Grad",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 13,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization \ud83c\udf93",
+   "location": "Remote in USA United States",
+   "country": "Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928?utm_source=Simplify&ref=Simplify",
+   "age_days": 14,
+   "skills": [
+    "Deep Learning"
+   ]
+  },
+  {
+   "company": "Marvell",
+   "title": "Software/Firmware Engineer \u2013 Early Career",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2?utm_source=Simplify&ref=Simplify",
+   "age_days": 14,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Rivet Industries",
+   "title": "Software Engineer New Grad - XR Team",
+   "location": "Bellevue, WA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 15,
+   "skills": []
+  },
+  {
+   "company": "Micron Technology",
+   "title": "Product Applications Engineer New Grad",
+   "location": "San Jose, CA Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 15,
+   "skills": []
+  },
+  {
+   "company": "Tesco",
+   "title": "Software Development Engineer 1",
+   "location": "United Kingdom",
+   "country": "United Kingdom",
+   "url": "https://tesco.avature.net/en_GB/careers/JobDetail/218753?utm_source=Simplify&ref=Simplify",
+   "age_days": 16,
+   "skills": []
+  },
+  {
+   "company": "Booz Allen",
+   "title": "Junior Data Scientist",
+   "location": "San Diego, CA",
+   "country": "United States",
+   "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120?utm_source=Simplify&ref=Simplify",
+   "age_days": 16,
+   "skills": []
+  },
+  {
+   "company": "Orion Digital",
+   "title": "Junior Full Stack AI Engineer",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 17,
+   "skills": []
+  },
+  {
+   "company": "Synectic Solutions",
+   "title": "Software Engineer 1",
+   "location": "Norco, CA",
+   "country": "United States",
+   "url": "https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I?utm_source=Simplify&ref=Simplify",
+   "age_days": 17,
+   "skills": []
+  },
+  {
+   "company": "Scout AI",
+   "title": "Software Engineer New Grad - Core Systems",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": []
+  },
+  {
+   "company": "WELLSTAR Technologies",
+   "title": "Junior Software Developer",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer?utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": []
+  },
+  {
+   "company": "WELLSTAR Technologies",
+   "title": "Junior Software Developer",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer?utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": []
+  },
+  {
+   "company": "Scout AI",
+   "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Hitachi",
+   "title": "Junior Condition Monitoring & Analytics Engineer",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HRERSU-London-Ludgate/Junior-Condition-Monitoring---Analytics-Engineer---12-month-FTC_R0141538?utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": [
+    "Observability",
+    "Analytics"
+   ]
+  },
+  {
+   "company": "XPENG Motors",
+   "title": "Software Engineer New Grad - Computing Platform",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002?utm_source=Simplify&ref=Simplify",
+   "age_days": 18,
+   "skills": []
+  },
+  {
+   "company": "Veeva Systems",
+   "title": "Associate Software Engineer New Grad",
+   "location": "Raleigh, NC",
+   "country": "United States",
+   "url": "https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 19,
+   "skills": []
+  },
+  {
+   "company": "Sonos",
+   "title": "Junior Software Development Engineer - Web",
+   "location": "Boston, MA Seattle, WA",
+   "country": "United States",
+   "url": "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912?utm_source=Simplify&ref=Simplify",
+   "age_days": 19,
+   "skills": []
+  },
+  {
+   "company": "Parallel Web Systems",
+   "title": "Early Career Software Engineer - Developer Experience",
+   "location": "Palo Alto, CA SF NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 19,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1",
+   "location": "Chandler, AZ",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/19953?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 19,
+   "skills": []
+  },
+  {
+   "company": "Prolucid Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Mississauga, ON, Canada",
+   "country": "Canada",
+   "url": "https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 19,
+   "skills": []
+  },
+  {
+   "company": "Serko",
+   "title": "Software Engineer 1",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 20,
+   "skills": []
+  },
+  {
+   "company": "Datalab USA",
+   "title": "Production Programmer \u2013 Entry Level SQL Developer",
+   "location": "Germantown, MD",
+   "country": "United States",
+   "url": "https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 20,
+   "skills": [
+    "SQL"
+   ]
+  },
+  {
+   "company": "Vanasse Hangen Brustlin",
+   "title": "Entry Level Transportation Safety Analyst \ud83c\udf93",
+   "location": "Washington, DC Raleigh, NC Charlotte, NC",
+   "country": "United States",
+   "url": "https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 20,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Embedded Software Developer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147?utm_source=Simplify&ref=Simplify",
+   "age_days": 20,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Embedded Software Engineer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175?utm_source=Simplify&ref=Simplify",
+   "age_days": 20,
+   "skills": []
+  },
+  {
+   "company": "WebAI",
+   "title": "Junior Software Developer",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 21,
+   "skills": []
+  },
+  {
+   "company": "Calyx Containers",
+   "title": "Junior Software Developer - Print & Packaging",
+   "location": "West Valley City, UT",
+   "country": "United States",
+   "url": "https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging?utm_source=Simplify&ref=Simplify",
+   "age_days": 21,
+   "skills": []
+  },
+  {
+   "company": "JP Morgan Chase",
+   "title": "Consumer Banking Financial Product Analyst New Grad - Consumer & Community Banking - Financial Product Focused",
+   "location": "Columbus, OH NYC",
+   "country": "",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810495?utm_source=Simplify&ref=Simplify",
+   "age_days": 21,
+   "skills": []
+  },
+  {
+   "company": "M&T Bank",
+   "title": "Management Development Program New Grad - Commercial Product Management",
+   "location": "Buffalo, NY",
+   "country": "United States",
+   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Commercial-Product-Management--Buffalo--NY-_R90323?utm_source=Simplify&ref=Simplify",
+   "age_days": 21,
+   "skills": [
+    "Product Management"
+   ]
+  },
+  {
+   "company": "Gradient MSP",
+   "title": "Junior Full Stack Developer",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://gradientmsp.bamboohr.com/careers/72/?utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Acuity Insurance",
+   "title": "Software Engineer 1",
+   "location": "Wisconsin",
+   "country": "",
+   "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=2621ceb4-172b-4f80-b042-b76aab90a2df&utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Secureframe",
+   "title": "Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Software Engineer New Grad - Oracle Cloud Infrastructure",
+   "location": "Nashville, TN",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824?utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1",
+   "location": "Salem, OR",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/21486?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Washington Nationals",
+   "title": "Junior Analyst - Player Projections",
+   "location": "Washington, DC",
+   "country": "United States",
+   "url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=8f5e2151-1a4e-4167-a96c-2ddc0b90b925&utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Daikin Comfort",
+   "title": "Data Engineer 1",
+   "location": "Waller, TX",
+   "country": "United States",
+   "url": "https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532&utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Further",
+   "title": "Analytics Developer New Grad",
+   "location": "Cleveland, OH",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002?utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "Further",
+   "title": "Graduate Program: Entry Level Analyst",
+   "location": "Cleveland, OH",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002?utm_source=Simplify&ref=Simplify",
+   "age_days": 23,
+   "skills": []
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "title": "Software Engineering New Grad",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": []
+  },
+  {
+   "company": "Lattice Semiconductor",
+   "title": "Junior BMC Firmware Engineer",
+   "location": "Duluth, GA",
+   "country": "United States",
+   "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Red Arch Solutions",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": []
+  },
+  {
+   "company": "Intelliforce-IT Solutions Group",
+   "title": "Junior Software Engineer - Prime",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": []
+  },
+  {
+   "company": "Omnimed",
+   "title": "ML Developer - Junior or Intermediate",
+   "location": "Cookshire-Eaton, QC, Canada",
+   "country": "Canada",
+   "url": "https://omnimed.bamboohr.com/careers/73/?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "title": "Hardware Engineer 1",
+   "location": "Clearwater, FL",
+   "country": "United States",
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/126722?utm_source=Simplify&ref=Simplify",
+   "age_days": 24,
+   "skills": []
+  },
+  {
+   "company": "Trinzic",
+   "title": "Junior Software Engineer",
+   "location": "Beavercreek, OH",
+   "country": "United States",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689?utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Wyetech",
+   "title": "Software Engineer 0 \u2013 Full Stack Development",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://wyetech.applytojob.com/apply/orUQyoZnAb/SWE0Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Specialized",
+   "title": "Early Career Equipment Product & Launch Manager",
+   "location": "Morgan Hill, CA",
+   "country": "United States",
+   "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Equipment-Product---Launch-Manager_R0012128?utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Specialized",
+   "title": "Early Career Data Engineer",
+   "location": "Morgan Hill, CA",
+   "country": "United States",
+   "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Data-Engineer_R0012117?utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Altamira Technologies",
+   "title": "Entry Level Intelligence Analyst",
+   "location": "Aurora, CO",
+   "country": "United States",
+   "url": "https://jobs.jobvite.com/altamiracorps/job/o0p7AfwQ?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Bracco",
+   "title": "Software Engineer 1",
+   "location": "Eden Prairie, MN",
+   "country": "United States",
+   "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481?utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Test Software Engineer 1 - Aviation",
+   "location": "Olathe, KS",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/20379?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 25,
+   "skills": []
+  },
+  {
+   "company": "Kira Learning",
+   "title": "Software Engineer Entry Level",
+   "location": "SF NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Fortinet",
+   "title": "Early Careers Software Developer",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Software Engineer New Grad Intern",
+   "location": "Nashville, TN",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Wyetech",
+   "title": "Software Engineer 0",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://wyetech.applytojob.com/apply/9N1fCIgQkv/SWE-0-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Wyetech",
+   "title": "Cloud Software Engineer 1",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Software Engineer 1 - Factory Platform",
+   "location": "Long Beach, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/relativity/jobs/8949325002?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Mirantis",
+   "title": "Software Engineer New Grad - Backend - Go",
+   "location": "Raleigh, NC",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": [
+    "Go"
+   ]
+  },
+  {
+   "company": "BIS Safety Software",
+   "title": "Junior Data Analyst",
+   "location": "Sherwood Park, AB, Canada",
+   "country": "Canada",
+   "url": "https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Compunetix",
+   "title": "Junior Hardware Engineer",
+   "location": "Monroeville, PA",
+   "country": "United States",
+   "url": "https://jobs.jobvite.com/compunetix/job/ol3oAfw6?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 26,
+   "skills": []
+  },
+  {
+   "company": "Wyetech",
+   "title": "Software Engineer 0 or 1",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "Laborie Medical Technologies",
+   "title": "Software Engineer 1",
+   "location": "Portsmouth, NH",
+   "country": "United States",
+   "url": "https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "Fortinet",
+   "title": "Embedded Software Engineer - Early Careers",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969?utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "Fortinet",
+   "title": "Early Careers: Software Engineer",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960?utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "CrossCountry Consulting",
+   "title": "Junior Forward Deployed Software Engineer",
+   "location": "McLean, VA",
+   "country": "United States",
+   "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "Roblox",
+   "title": "Data Scientist \u2013 PhD Early Career - Safety \ud83c\udf93",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186&utm_source=Simplify&ref=Simplify",
+   "age_days": 27,
+   "skills": []
+  },
+  {
+   "company": "Intuit",
+   "title": "Graduate Software Engineer 1",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.intuit.com/job/london/graduate-software-engineer-1/27595/103261389616?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Sierra Nevada Corporation",
+   "title": "Software Engineer 1",
+   "location": "Lone Tree, CO",
+   "country": "United States",
+   "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Mission Modeling, Simulation & Software Engineer New Grad",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Frontend Engineer New Grad",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/95FB1074E4/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Software Engineer 1",
+   "location": "Marlborough, MA",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I_01888972?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "General Dynamics Mission Systems",
+   "title": "Platform Services Software Engineer Entry Level",
+   "location": "Scottsdale, AZ",
+   "country": "United States",
+   "url": "https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Junior Product Engineer - Interactive Experiences",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Junior Full Stack Engineer",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/DFC51193B4/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Product Engineer New Grad",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Backend Engineer New Grad",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/472CF47F60/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "edmentum",
+   "title": "Software Engineer 1",
+   "location": "Bloomington, MN",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer Early Career - Amazon Dedicated Cloud",
+   "location": "5 locations Seattle, WA Jessup, MD Arlington County, Arlington, VA Denver, CO Herndon, VA",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Product Builder, Early Career",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/854A2D27D1/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Salesforce",
+   "title": "Software Engineer New Grad",
+   "location": "7 locations Palo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA",
+   "country": "India",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Salesforce",
+   "title": "Software Engineering AMTS New Grad",
+   "location": "7 locations Palo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA",
+   "country": "India",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Multi Media",
+   "title": "Software Engineer 1/2",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Planview",
+   "title": "Software Engineer 1",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://careers.planview.com/jobs/5149?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Wolverine Trading",
+   "title": "C++ Software Engineer New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "CSI",
+   "title": "Software Engineer 1 - C#/.NET",
+   "location": "Paducah, KY Valparaiso, IN",
+   "country": "United States",
+   "url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C#"
+   ]
+  },
+  {
+   "company": "Shield AI",
+   "title": "Software Engineer 1 New Grad - Software - Autonomy Capabilities",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ande",
+   "title": "Software Engineer \u2013 Early Career - AI",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Prosync",
+   "title": "Software Engineer 0/1",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://apply.workable.com/prosync/j/6ECFBED6E7/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ASM International",
+   "title": "Software Engineer \u2013 Early Career",
+   "location": "Phoenix, AZ",
+   "country": "United States",
+   "url": "https://www.asm.com/open-vacancies/?gh_jid=5019821101&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Chewy",
+   "title": "Software Engineer 1 - Full Stack - Promotions",
+   "location": "Boston, MA",
+   "country": "United States",
+   "url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer \u2013 Early Career",
+   "location": "Redmond, WA",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "StubHub",
+   "title": "Software Engineer New Grad - Consumer Experience",
+   "location": "NYC",
+   "country": "",
+   "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Peraton",
+   "title": "Cloud Software Engineer 1",
+   "location": "Fort Meade, MD",
+   "country": "United States",
+   "url": "https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Everwatch",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Developer Engineer 1 - Security Platform",
+   "location": "Seattle, WA SF Irvine, CA",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Security"
+   ]
+  },
+  {
+   "company": "Twitch",
+   "title": "Software Development Engineer 1 - Security Platform",
+   "location": "Seattle, WA SF Irvine, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Security"
+   ]
+  },
+  {
+   "company": "Twitch",
+   "title": "Software Development Engineer 1 - Security Platform",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8931343002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Security"
+   ]
+  },
+  {
+   "company": "Twitch",
+   "title": "Software Development Engineer 1 - Security Platform",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8929545002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Security"
+   ]
+  },
+  {
+   "company": "RELX",
+   "title": "Software Engineer 1 New Grad - Software Engineer I",
+   "location": "Alpharetta, GA",
+   "country": "United States",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LexisNexis Risk Solutions",
+   "title": "Software Engineer 1 New Grad - Software Engineer I",
+   "location": "Alpharetta, GA",
+   "country": "United States",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Databricks",
+   "title": "Software Engineer New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8847747002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Built Technologies",
+   "title": "Innovation Software Engineer 1 - Marketplace",
+   "location": "Nashville, TN",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4749545005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "BodySpec",
+   "title": "Junior Software Engineer",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TSC",
+   "title": "Software Engineer 1",
+   "location": "Silver Spring, MD",
+   "country": "United States",
+   "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Spring Boot"
+   ]
+  },
+  {
+   "company": "EQL Tech",
+   "title": "Founding Full Stack Engineer - Fintech & Edtech",
+   "location": "SF",
+   "country": "",
+   "url": "https://apply.workable.com/eqltech/j/E001CE3E7F/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Developer Engineer 1 - Graviton Software - Annapurna Labs",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SambaNova Systems",
+   "title": "ML Infrastructure Engineer New Grad",
+   "location": "Austin, TX San Jose, CA",
+   "country": "United States",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "SambaNova Systems",
+   "title": "Compiler Engineer New Grad",
+   "location": "Austin, TX San Jose, CA",
+   "country": "United States",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Sierra",
+   "title": "Software Engineer New Grad - Agent",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "HNTB",
+   "title": "Software Engineer 1 New Grad",
+   "location": "Tampa, FL Tallahassee, FL",
+   "country": "United States",
+   "url": "https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "HNTB",
+   "title": "Software Engineer 1 New Grad",
+   "location": "Tampa, FL Tallahassee, FL",
+   "country": "United States",
+   "url": "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer 1 Early Career - Annapurna Labs",
+   "location": "4 locations Seattle, WA Austin, TX NYC Cupertino, CA",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer \u2013 Early Career",
+   "location": "Vancouver, BC, Canada",
+   "country": "Canada",
+   "url": "https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Twitch",
+   "title": "Software Engineer 1",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8906750002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1 - C++ MEC Maptech",
+   "location": "Olathe, KS",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/20439?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "EBSCO",
+   "title": "Software Developer Engineer 1",
+   "location": "Birmingham, AL",
+   "country": "United States",
+   "url": "https://careers-ebscoind.icims.com/jobs/2112/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Quora",
+   "title": "Full Stack Software Engineer New Grad",
+   "location": "Remote in USA Remote in Canada",
+   "country": "Remote",
+   "url": "https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "WTW",
+   "title": "Software Developer New Grad",
+   "location": "Reigate, UK",
+   "country": "",
+   "url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer New Grad - Query Engines",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer New Grad - Query Engines",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineer \u2013 Early Career",
+   "location": "9 locations Madison, WI Boston, MA Seattle, WA Austin, TX Detroit, MI Santa Clara, CA Arlington County, Arlington, VA Minneapolis, MN Denver, CO",
+   "country": "United States",
+   "url": "https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "VTG",
+   "title": "Junior Software Engineer",
+   "location": "Hanover, MD",
+   "country": "United States",
+   "url": "https://careers.vtgdefense.com/jobs/9669?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Arcfield",
+   "title": "Software Engineer 1",
+   "location": "Rome, NY",
+   "country": "United States",
+   "url": "https://careers.arcfield.com/jobs/8780?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Capgemini",
+   "title": "Software Engineer New Grad",
+   "location": "Telford, UK Hove, Brighton and Hove, UK",
+   "country": "",
+   "url": "https://careers.capgemini.com/job/Telford-Graduate-Software-Engineering-Programme-2027-1/1443172033/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SirenOpt",
+   "title": "Software Engineer - Early Career - C++ & Systems",
+   "location": "San Leandro, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "CLEAR",
+   "title": "Software Development Engineer 1",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8241829?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "AeroVironment",
+   "title": "Junior Software Engineer",
+   "location": "Jessup, MD",
+   "country": "United States",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "KLA",
+   "title": "Software Engineer 1",
+   "location": "Ann Arbor, MI",
+   "country": "United States",
+   "url": "https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-1_2642057?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer New Grad - Instruments team",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011718003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Engineer New Grad - DL Kernel Libraries",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Aurelian",
+   "title": "Software Engineer New Grad",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Forge Nano",
+   "title": "Software Engineer 1",
+   "location": "Thornton, CO",
+   "country": "United States",
+   "url": "https://forge-nano.breezy.hr/p/66630c61f7e4/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Two Sigma",
+   "title": "Software Engineer New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://twosigma.avature.net/careers/JobDetail/14020?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Chalk",
+   "title": "Software Engineer New Grad",
+   "location": "SF NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Simpson Strong-Tie",
+   "title": "Associate Equipment Software Engineer New Grad",
+   "location": "Fulton, MO",
+   "country": "United States",
+   "url": "https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amentum",
+   "title": "Software Engineer 1",
+   "location": "Hanover, MD",
+   "country": "United States",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0171606?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "IXL Learning",
+   "title": "Software Engineer New Grad",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8862043002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpruceID",
+   "title": "Full-Stack Software Engineer New Grad",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1 - Web Applications",
+   "location": "Olathe, KS",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/20219?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "CACI",
+   "title": "Entry Level C# Software Engineer",
+   "location": "Virginia Beach, VA",
+   "country": "United States",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Virginia-Beach-VA-US/Entry-Level-C--Software-Engineer_333249?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C#"
+   ]
+  },
+  {
+   "company": "Pure Storage",
+   "title": "Software Engineer New Grad",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249851?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer 1 New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer 1 New Grad",
+   "location": "SF NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Mach Industries",
+   "title": "Software Engineer New Grad - Software",
+   "location": "Huntington Beach, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/machindustries/jobs/4401995009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Astera Labs",
+   "title": "Applied AI New Grad - Non Silicon",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ID.me",
+   "title": "Software Development Engineer 2 New Grad - Life Hub - Super App",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/idme/jobs/8011095003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Konrad Group",
+   "title": "Mobile Developer Entry Level",
+   "location": "Toronto, ON, Canada",
+   "country": "Canada",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=7976082003&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Thales",
+   "title": "Software Engineer New Grad",
+   "location": "Belfast, UK",
+   "country": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Belfast/XMLNAME-2027-Software-Engineering-Graduate_R0337788?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Thales",
+   "title": "Software Engineering New Grad",
+   "location": "Templecombe, UK",
+   "country": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Templecombe/XMLNAME-2027-Software-Engineering-Graduate_R0337787?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Thales",
+   "title": "Software Engineering New Grad",
+   "location": "Crawley, UK",
+   "country": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Crawley/XMLNAME-2027-Software-Engineering-Graduate_R0337725?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Thales",
+   "title": "Software Engineer New Grad",
+   "location": "Glasgow, UK",
+   "country": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Glasgow/XMLNAME-2027-Software-Engineering-Graduate_R0337840?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Thales",
+   "title": "Software Engineering New Grad",
+   "location": "Cheadle, UK",
+   "country": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cheadle/XMLNAME-2027-Software-Engineering-Graduate_R0337871?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Motorola",
+   "title": "Junior Software Engineer - AI Agent Platform",
+   "location": "Remote in Canada",
+   "country": "Remote",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Graduate Systems/Software Engineer 1",
+   "location": "Bloomington, MN",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Graduate-Systems-Software-Engineer-I_1213439?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Parasail",
+   "title": "Software Engineer New Grad - Forward Deploy",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Fellow",
+   "title": "Software Engineer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Software Engineer 1",
+   "location": "Cedar Rapids, IA",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Swarm Aero",
+   "title": "Software Engineer Early Career - Real-Time Systems",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Harbor",
+   "title": "Junior Developer - Finance Systems",
+   "location": "Remote in UK Remote in Canada",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/harborglobal/jobs/5238900007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ZipRecruiter",
+   "title": "Software Engineer New Grad - Multiple Teams",
+   "location": "Santa Monica, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Adobe",
+   "title": "Software Engineer New Grad",
+   "location": "6 locations Seattle, WA SF Austin, TX San Jose, CA NYC Lehi, UT",
+   "country": "United States",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Scale AI",
+   "title": "Software Engineer New Grad - Public Sector",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SeatGeek",
+   "title": "Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://seatgeek.com/jobs/8227548?gh_jid=8227548&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Qumulo",
+   "title": "Software Development Engineer New Grad",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RELX",
+   "title": "Software Engineer New Grad",
+   "location": "Alpharetta, GA",
+   "country": "United States",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Tech-Accelarate-Graduate-Program_R118810-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LexisNexis Risk Solutions",
+   "title": "Software Engineer New Grad",
+   "location": "Alpharetta, GA",
+   "country": "United States",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelarate-Graduate-Program_R118810?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Authentic",
+   "title": "Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Accenture",
+   "title": "Software Engineering New Grad",
+   "location": "Newcastle upon Tyne, UK",
+   "country": "",
+   "url": "https://accenture.pinpointhq.com/en/postings/fff24465-85e4-4642-a888-8df902586f39?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Accenture",
+   "title": "Software Engineer New Grad",
+   "location": "Bristol, UK",
+   "country": "",
+   "url": "https://accenture.pinpointhq.com/en/postings/106b5cb5-20ea-4d22-8f92-c29c599f0dc6?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Accenture",
+   "title": "Software Engineering New Grad",
+   "location": "Glasgow, UK",
+   "country": "",
+   "url": "https://accenture.pinpointhq.com/en/postings/ace42afc-8144-49f7-84df-c9dbb66e352f?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Accenture",
+   "title": "Software Engineering New Grad",
+   "location": "Edinburgh, UK",
+   "country": "",
+   "url": "https://accenture.pinpointhq.com/en/postings/78aa2ac9-c644-40be-87d3-f2c3a9e06e64?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Accenture",
+   "title": "Software Engineering New Grad",
+   "location": "Manchester, UK",
+   "country": "",
+   "url": "https://accenture.pinpointhq.com/en/postings/c2cbc079-dce6-4033-88a2-79b1246cdf21?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Applied Materials",
+   "title": "Software Engineer New Grad",
+   "location": "Gloucester, MA",
+   "country": "United States",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Study.com",
+   "title": "Software Engineer New Grad - AI-Native",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://study.com/pages/jobApplication.html/?gh_jid=5429313008&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Wolverine Trading",
+   "title": "Entry Level C++ Software Engineer",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "Deliveroo",
+   "title": "Software Engineer New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202627?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Meow",
+   "title": "Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Headlands Tech Holdings",
+   "title": "C++ Software Developer New Grad",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "Jampack AI",
+   "title": "Founding Product Engineer",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/jampack-ai/8668f920-0640-42b9-8bb4-d322c14e97a9/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SuperApp",
+   "title": "Software Engineer - Early Careers",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/superapp/jobs/8813982002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager New Grad",
+   "location": "Seattle, WA SF NYC",
+   "country": "",
+   "url": "https://stripe.com/jobs/search?gh_jid=7737124&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Viggle AI",
+   "title": "Full-Stack Software Engineer New Grad - AI & 3D Creator Tools",
+   "location": "Toronto, ON, Canada",
+   "country": "Canada",
+   "url": "https://jobs.ashbyhq.com/viggle/98352e43-0f84-4df8-9f17-88520fe8314a/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SingleStore",
+   "title": "Software Engineer New Grad",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205427?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SingleStore",
+   "title": "Software Engineer New Grad",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bruno Independent Living Aids",
+   "title": "Junior Software Developer - AI Focus",
+   "location": "Oconomowoc, WI",
+   "country": "United States",
+   "url": "https://careers-bruno.icims.com/jobs/3336/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Tower Research Capital",
+   "title": "C++ Software Developer New Grad - Rotational Program",
+   "location": "Montreal, QC, Canada",
+   "country": "Canada",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8126667&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "Capital de Recherche Tower",
+   "title": "C++ Software Developer New Grad",
+   "location": "Montreal, QC, Canada",
+   "country": "Canada",
+   "url": "https://www.tower-research.ca/postes-vacants/?gh_jid=8126668&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "C3.ai",
+   "title": "Platform Full-Stack Engineer New Grad",
+   "location": "Redwood City, CA",
+   "country": "United States",
+   "url": "https://c3.ai/job-description/8801434002?gh_jid=8801434002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Scale AI",
+   "title": "Software Engineer New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Imbue",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/imbueunlisted/jobs/4404628009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "iSoftStone",
+   "title": "Junior Full Stack Software Engineer",
+   "location": "Palo Alto, CA",
+   "country": "United States",
+   "url": "https://jobs.jobvite.com/isoftstone/job/oB4MAfwL?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Perpay",
+   "title": "Software Engineer New Grad",
+   "location": "Philadelphia, PA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/perpay/jobs/4034578007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Atlassian",
+   "title": "Software Engineer New Grad - 2027 Graduate",
+   "location": "Burnaby, BC, Canada Vancouver, BC, Canada Richmond, BC, Canada",
+   "country": "Canada",
+   "url": "https://campus-globalcareers-atlassian.icims.com/jobs/26070/software-engineer%2c-2027-graduate-canada/job?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software - Starship",
+   "location": "Hawthorne, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8743362002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1 - Android",
+   "location": "Yarmouth, ME",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/16587?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Android"
+   ]
+  },
+  {
+   "company": "Scale AI",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Systems & Software Engineer New Grad - Multi-Domain Mission Planning Development",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/59974?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "DoorDash",
+   "title": "Software Engineer 1 - Entry-Level",
+   "location": "5 locations Seattle, WA SF LA NYC Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "InterSystems",
+   "title": "Software Engineer Rotational Program - Early Career",
+   "location": "Boston, MA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/intersystems/jobs/7827894003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Software Developer New Grad - Engagement Optimization",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/59510?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Textron",
+   "title": "Software Engineer 1 - Electronic Systems",
+   "location": "Hunt Valley, Cockeysville, MD",
+   "country": "United States",
+   "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342666&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Stripe",
+   "title": "Software Engineer New Grad",
+   "location": "Toronto, ON, Canada",
+   "country": "Canada",
+   "url": "https://stripe.com/jobs/search?gh_jid=8157838&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Stripe",
+   "title": "Software Engineer New Grad",
+   "location": "Seattle, WA SF NYC",
+   "country": "",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128744&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Sierra",
+   "title": "Software Engineer New Grad - Agent",
+   "location": "SF NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LexisNexis Risk Solutions",
+   "title": "Software Engineer New Grad - Risk Solutions Technology Graduate Program",
+   "location": "Boca Raton, FL",
+   "country": "United States",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Boca-Raton-FL/Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023-2?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Blue Origin",
+   "title": "Software Development Engineer 1 - Early Career - 2027 Starts",
+   "location": "6 locations Seattle, WA LA Cape Canaveral, FL Kent, WA Denver, CO Huntsville, AL",
+   "country": "United States",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Software Engineer New Grad",
+   "location": "10 locations Andover, MA Bloomington, MN San Jose, CA Spring, TX Durham, NC Westford, MA Chippewa Falls, WI Fort Collins, CO Sunnyvale, CA Roseville, CA",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Graduate_1213624-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Spring Boot"
+   ]
+  },
+  {
+   "company": "Garmin",
+   "title": "Software Engineer 1 - Aviation Backend Web",
+   "location": "Olathe, KS",
+   "country": "United States",
+   "url": "https://careers.garmin.com/jobs/19142?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "True Anomaly",
+   "title": "Software Engineer 1 New Grad - Full Stack",
+   "location": "Long Beach, CA Denver, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Leidos",
+   "title": "Junior Software Engineer - Intel Sector",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Laurel-MD/Junior-Software-Engineer_R-00190592?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "True Anomaly",
+   "title": "Software Engineer 1 New Grad - Spacecraft Simulation",
+   "location": "Long Beach, CA Denver, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Shield AI",
+   "title": "Software Engineer 1 - Hardware Test",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hyphenate",
+   "title": "Software Engineer New Grad",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Google",
+   "title": "Software Engineer Early Career - Multiple Teams \ud83c\udf93",
+   "location": "12 locations Madison, WI Seattle, WA Austin, TX LA Raleigh, NC San Bruno, CA Durham, NC Kirkland, WA NYC Sunnyvale, CA Mountain View, CA Atlanta, GA",
+   "country": "United States",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/84680705375642310?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Trinzic",
+   "title": "Junior Software Engineer",
+   "location": "7 locations King of Prussia, PA Chantilly, VA San Antonio, TX Clearfield, UT Columbia, MD Beavercreek, OH El Segundo, CA",
+   "country": "United States",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/JR-Software-Engineer_R2128745?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "General Dynamics Mission Systems",
+   "title": "Software Engineer - Entry Level",
+   "location": "Manassas, VA",
+   "country": "United States",
+   "url": "https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software - Application Software",
+   "location": "Hawthorne, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Human Interest",
+   "title": "Software Engineer 1",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/humaninterestswe1/jobs/8083833?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software",
+   "location": "Brownsville, TX",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8729121002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Koah",
+   "title": "Software Engineer - Early Career",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "CACI",
+   "title": "Entry Level Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Marlabs",
+   "title": "Entry Level Programmer Analyst \ud83c\udf93",
+   "location": "Piscataway, NJ",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/MarlabsInc1/83216249?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bags",
+   "title": "Junior Full Stack Engineer",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/bagsfm/012239d1-0c6c-4e87-9cfa-22d8ba4e5cb4/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Notion",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Wolverine Trading",
+   "title": "Entry Level C++ Software Engineer",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://wolve.pinpointhq.com/en/postings/1f33c89b-2592-498d-b45a-1b2092cf944e?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "Wolverine Trading",
+   "title": "Entry Level C++ Software Engineer",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://wolve.pinpointhq.com/en/postings/e03d9864-a128-40ff-91b5-dfc9fd1b59d6?ats=pinpointhq&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "C++"
+   ]
+  },
+  {
+   "company": "Applied Intuition",
+   "title": "Software Engineer New Grad - December 2026",
+   "location": "Ann Arbor, MI Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software - Starlink",
+   "location": "Bastrop, TX",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Composio",
+   "title": "Fullstack Engineer New Grad - Product Team",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer New Grad - Creator Strategy",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7672976491146004741?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "9to9 Software Solutions",
+   "title": "Entry Level Software Developer",
+   "location": "Copperhill, TN",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "9to9 Software Solutions",
+   "title": "Entry Level Software Developer",
+   "location": "Randolph AFB, TX",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "PathAI",
+   "title": "Software Engineer 1 - Fullstack",
+   "location": "Boston, MA",
+   "country": "United States",
+   "url": "https://www.pathai.com/careers/8696764002?gh_jid=8696764002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Blue Origin",
+   "title": "Software Development Engineer 1 Intern",
+   "location": "9 locations Seattle, WA LA Space Coast, FL Longmont, CO Arlington County, Arlington, VA Reston, VA Denver, CO Huntsville, AL Van Horn, TX",
+   "country": "United States",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LPL Financial Holdings",
+   "title": "Software Engineering New Grad",
+   "location": "Austin, TX Fort Mill, SC Charlotte, NC",
+   "country": "United States",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Arondite",
+   "title": "Deployed Software Engineer New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://apply.workable.com/arondite/j/5C5C551ADA/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Backend Inference Runtime Engineer New Grad - AML Inference",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7669789046777940229/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Roblox",
+   "title": "Software Engineer - Early Career",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Entry Level & Senior Software Engineer - Core AI Software - Machine Learning Engineering",
+   "location": "San Diego, CA",
+   "country": "United States",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446718018413?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "TikTok",
+   "title": "Frontend Software Engineer New Grad - Ads Interface",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7668569995571726597?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Software Engineer New Grad - Ads Infrastructure",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7668879883938203957?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "AeroVironment",
+   "title": "Junior Software Engineer",
+   "location": "Jessup, MD",
+   "country": "United States",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer New Grad - AI Infrastructure-Compute Efficiency & Scheduling",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7668799020705679669/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer New Grad - AI Infra Compute \ud83c\udf93",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7667303429264115973/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "IntelliGenesis",
+   "title": "Software Engineer 0",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "http://intelligenesis.applytojob.com/apply/JgkJsYNePv/Software-Engineer-Level-0?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "WonderBotz",
+   "title": "Junior Software Engineer",
+   "location": "Princeton, NJ",
+   "country": "United States",
+   "url": "https://wonderbotz.applytojob.com/apply/RrI9QanYDY/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "HarmonyTech",
+   "title": "Junior Software Developer - .NET",
+   "location": "Herndon, VA",
+   "country": "United States",
+   "url": "https://harmonytech.applytojob.com/apply/uhDb8hMR9P/Junior-Software-Developer-NET?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "EAi Technologies",
+   "title": "Entry Level Software Developer",
+   "location": "Vienna, VA",
+   "country": "United States",
+   "url": "https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "EAi Technologies",
+   "title": "Entry Level .NET Software Developer",
+   "location": "Vienna, VA",
+   "country": "United States",
+   "url": "https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer New Grad - Feed Safety",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7663028952600807733?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer New Grad - Trust & Safety",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7665994926887291189?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7663036952090347829?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Backend Software Engineer New Grad - Trust & Safety",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7664533229944178949?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TikTok",
+   "title": "Software Engineer New Grad - Business Integrity",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://lifeattiktok.com/search/7668592494649690421?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Peterson Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://petersontechnologies.applytojob.com/apply/Y3TD9CDM0V/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Peterson Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://petersontechnologies.applytojob.com/apply/ma86Yof82u/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "GliaCell Technologies",
+   "title": "Junior Java Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://gliacelltechnologies.applytojob.com/apply/5LJjRwD5B9/Junior-Java-Software-Engineer?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Java"
+   ]
+  },
+  {
+   "company": "ManTech",
+   "title": "Software Engineer 1",
+   "location": "Crane, IN",
+   "country": "United States",
+   "url": "https://mantech.avature.net/en_US/careers/JobDetail/61501?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NewsBreak",
+   "title": "Software Engineer Junior New Grad - ML Infra",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4615879006?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer \u2013 New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer New Grad - UK Government",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Cadence Design Systems",
+   "title": "Multibody Dynamics Application Software Developer New Grad - Adams",
+   "location": "Livonia, MI",
+   "country": "United States",
+   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Cadence Design Systems",
+   "title": "Multibody Dynamics Application Software Developer New Grad - Adams",
+   "location": "Livonia, MI",
+   "country": "United States",
+   "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788-2?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Cadence Design Systems",
+   "title": "Multibody Dynamics Application Software Developer New Grad - Adams",
+   "location": "Livonia, MI",
+   "country": "United States",
+   "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788-3?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Freedom Technology Solutions Group",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Nooks",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/nooks/311d6e70-5cfa-4e80-89f6-fe00ac1f9f53/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bridger",
+   "title": "Early Career Product Engineer",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Supernova Technology",
+   "title": "Junior Software Engineer",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://ats.rippling.com/supernova-technology/jobs/7ea1a05c-b0e6-4f1a-b53c-193ce3d91502?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Strada",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/stradahq/626411c6-808e-4eb2-b28d-76f5d88e0af6/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Faros AI",
+   "title": "Software Engineer New Grad",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "InstaLILY",
+   "title": "Software Engineer 1 - General",
+   "location": "SF NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4271757009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Backend Compiler Engineer New Grad",
+   "location": "Canada Santa Clara, CA",
+   "country": "Canada",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Pylon",
+   "title": "Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Peraton",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://careers-peraton.icims.com/jobs/168379/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Amentum",
+   "title": "Entry Level Software Engineer",
+   "location": "Fredericksburg, VA Dahlgren, VA",
+   "country": "United States",
+   "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Notion",
+   "title": "Software Engineer \u2013 Early Career - AI",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Citadel",
+   "title": "Software Engineer \u2013 University Graduate",
+   "location": "4 locations Greenwich, CT Houston, TX Miami, FL NYC",
+   "country": "",
+   "url": "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer New Grad - Defense",
+   "location": "Washington, DC",
+   "country": "United States",
+   "url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer New Grad - Defense",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Palantir",
+   "title": "Software Engineer New Grad - Defense",
+   "location": "Palo Alto, CA",
+   "country": "United States",
+   "url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Cylake",
+   "title": "Software Engineer \u2013 University Grad",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Solerity",
+   "title": "JavaScript Software Engineer 1 - TS/SCI with Poly",
+   "location": "Fort Meade, MD",
+   "country": "United States",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4272523?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "JavaScript",
+    "TypeScript"
+   ]
+  },
+  {
+   "company": "Solerity",
+   "title": "JavaScript Developer Software Engineer 1",
+   "location": "Fort Meade, MD",
+   "country": "United States",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4272488?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "JavaScript"
+   ]
+  },
+  {
+   "company": "EXL",
+   "title": "Junior Software Developer",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15785?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Quantiq",
+   "title": "Software Developer New Grad",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/quantiq/jobs/4280650009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Markon",
+   "title": "Software Engineer 0",
+   "location": "Fort Meade, MD",
+   "country": "United States",
+   "url": "https://markonsolutions.jibeapply.com/jobs/8403?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Software Engineer New Grad - Hardware Tools and Methodology \ud83c\udf93",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Peraton",
+   "title": "Junior Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "country": "United States",
+   "url": "https://careers-peraton.icims.com/jobs/147065/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Julius AI",
+   "title": "Refresh Software Engineer New Grad - Product",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Mytos",
+   "title": "Junior/Mid Software Engineer",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.lever.co/mytos/bbb558c0-d769-4b5f-a3a7-025642c2626d/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Wonderschool",
+   "title": "Early Career Software Engineer - Applied AI",
+   "location": "SF",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Associate Product Manager New Grad",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/10419258C9/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Bask Health",
+   "title": "Junior Product Manager - Intakes & Conversion",
+   "location": "Remote in USA",
+   "country": "Remote",
+   "url": "https://apply.workable.com/bask-health-1/j/EB2C2D9268/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Campus Switching Product Manager New Grad",
+   "location": "San Jose, CA Roseville, CA",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California/Campus-Switching-Product-Manager-Graduate_1214267-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Campus Switching Product Manager New Grad",
+   "location": "San Jose, CA Roseville, CA",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Roseville-California/Campus-Switching-Product-Manager-Graduate_1214267?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Addepar",
+   "title": "Product Manager \u2013 Early Career - AI Platform",
+   "location": "NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910404002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Applied Materials",
+   "title": "Service Product Manager New Grad - Product Line Management \ud83c\udf93",
+   "location": "Austin, TX Santa Clara, CA",
+   "country": "United States",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Service-Product-Manager-Product-Line-Management-New-College-Grad--Master-s--Santa-Clara--CA-Austin--TX-_R2629842?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "IXL Learning",
+   "title": "Associate Product Manager New Grad",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8862211002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "M&T Bank",
+   "title": "Forward Deployed Digital Product Analyst New Grad - IS",
+   "location": "Wilmington, DE",
+   "country": "United States",
+   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst---Wilmington--DE-_R89998?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "M&T Bank",
+   "title": "Management Development Program New Grad - IS Forward Deployed Product Analyst",
+   "location": "Wilmington, DE",
+   "country": "United States",
+   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst--Wilmington--DE-_R89997?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Capgemini",
+   "title": "Junior Product Manager \ud83c\udf93",
+   "location": "Massachusetts",
+   "country": "",
+   "url": "https://careers.capgemini.com/job/Pricing-and-product-support/1287283201/?ats=successfactors&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LPL Financial Holdings",
+   "title": "Product Management New Grad - Product",
+   "location": "Austin, TX Fort Mill, SC Charlotte, NC",
+   "country": "United States",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Product Management"
+   ]
+  },
+  {
+   "company": "Micron Technology",
+   "title": "HBM Product Manager \u2013 New College Grad \ud83c\udf93",
+   "location": "Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Medpace",
+   "title": "Junior Data Governance Analyst",
+   "location": "Cincinnati, OH",
+   "country": "United States",
+   "url": "https://careers.medpace.com/jobs/13127?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Engineer/Analyst New Grad - ISRT and BMC2 Applications \ud83c\udf93",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Netholabs",
+   "title": "Junior AI/ML Engineer",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/netholabs/a16457f4-63a5-4a75-82d4-04ea2fc4e393/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Vancouver Coastal Health",
+   "title": "Junior Business Advisor - Data & Analytics",
+   "location": "Vancouver, BC, Canada",
+   "country": "Canada",
+   "url": "https://careers-vch.icims.com/jobs/170905/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "SambaNova Systems",
+   "title": "Machine Learning Engineer New Grad",
+   "location": "Austin, TX San Jose, CA",
+   "country": "United States",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Integration Innovation (i3)",
+   "title": "Junior Machine Learning Engineer",
+   "location": "Arlington County, Arlington, VA",
+   "country": "United States",
+   "url": "https://i3-corps.jibeapply.com/jobs/5417?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "ByteDance",
+   "title": "Research Scientist New Grad - Video and Edge - Multimedia Lab \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7670374385110599989/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "HNTB",
+   "title": "GIS Analyst 1 New Grad",
+   "location": "Tallahassee, FL",
+   "country": "United States",
+   "url": "https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Tallahassee-FL/New-Grad-GIS-Analyst-I_R-32164?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "HNTB",
+   "title": "GIS Analyst 1 New Grad",
+   "location": "Tallahassee, FL",
+   "country": "United States",
+   "url": "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tallahassee-FL/New-Grad-GIS-Analyst-I_R-32164-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Affirm",
+   "title": "Analyst \u2013 Early Career - Full Stack",
+   "location": "SF Remote in USA NYC",
+   "country": "Remote",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Node.Digital",
+   "title": "Junior AI/ML Engineer",
+   "location": "Herndon, VA",
+   "country": "United States",
+   "url": "https://apply.workable.com/node/j/2E183FDDB9/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Medpace",
+   "title": "Junior Business Intelligence Analyst",
+   "location": "Cincinnati, OH",
+   "country": "United States",
+   "url": "https://careers.medpace.com/jobs/13058?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Duolingo",
+   "title": "AI Research Engineer New Grad \ud83c\udf93",
+   "location": "Pittsburgh, PA NYC",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8883870002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Duolingo",
+   "title": "AI Research Engineer New Grad \ud83c\udf93",
+   "location": "Pittsburgh, PA NYC",
+   "country": "",
+   "url": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Handshake",
+   "title": "Machine Learning Engineer 1",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/handshake/42aca7f5-2f58-40ef-a6ce-19027d32a12f/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Roblox",
+   "title": "Senior Machine Learning Engineer - PhD Early Career \ud83c\udf93",
+   "location": "San Mateo, CA",
+   "country": "United States",
+   "url": "https://careers.roblox.com/jobs/8242623?gh_jid=8242623&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "PhD New Grad - Strategic Deterrent Nuclear Survivability Analyst - System Modeling, Evaluation, and Planning Group \ud83c\udf93",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/60114?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Research Scientist PhD New Grad - Autonomous Systems and Physical AI Research \ud83c\udf93",
+   "location": "Santa Clara, CA",
+   "country": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Astera Labs",
+   "title": "Data Analyst New Grad",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731994005?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Atlassian",
+   "title": "Data Engineer New Grad",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Medpace",
+   "title": "Junior Business Intelligence Analyst",
+   "location": "Cincinnati, OH",
+   "country": "United States",
+   "url": "https://careers.medpace.com/jobs/12986?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Relling",
+   "title": "Robotics Software Engineer New Grad",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Frontier Technology",
+   "title": "Early Career Associate Data Scientist",
+   "location": "Norfolk, VA",
+   "country": "United States",
+   "url": "https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Quora",
+   "title": "Software Engineer New Grad - Machine Learning Platform",
+   "location": "Remote in USA Remote in Canada",
+   "country": "Remote",
+   "url": "https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Adobe",
+   "title": "Machine Learning Engineer New Grad \ud83c\udf93",
+   "location": "7 locations Seattle, WA SF Austin, TX San Jose, CA Waltham, MA NYC Lehi, UT",
+   "country": "United States",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Peraton",
+   "title": "Artificial Intelligence/Machine Learning Engineer 1",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://peraton.jibeapply.com/jobs/171011?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "WTW",
+   "title": "Data Scientist New Grad - Insurance Consulting",
+   "location": "London, UK Reigate, UK",
+   "country": "",
+   "url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605389?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Blenheim Chalcot",
+   "title": "Junior Software Engineer",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Rolls-Royce",
+   "title": "Junior Machine Learning Engineer",
+   "location": "Indianapolis, IN",
+   "country": "India",
+   "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "ID.me",
+   "title": "Data Scientist New Grad \ud83c\udf93",
+   "location": "Mountain View, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Data Scientist New Grad - Computer Scientist - Decision Systems \ud83c\udf93",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/59918?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Data Analyst New Grad - Engagement Optimization",
+   "location": "Laurel, MD",
+   "country": "United States",
+   "url": "https://careers.jhuapl.edu/jobs/59507?icims=1&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Goaly",
+   "title": "Founding Senior AI Infrastructure Engineer",
+   "location": "Palo Alto, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/goaly/ce5f6b51-0258-4956-87cf-c630a08323c7/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Trinzic",
+   "title": "Junior Data Engineer",
+   "location": "Reston, VA",
+   "country": "United States",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Data-Engineer--JR_R2128783?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Smarter Agent",
+   "title": "Junior Data Engineer - Multiple Teams",
+   "location": "Collingswood, NJ",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/SmarterAgent/743999706496509?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Micron Technology",
+   "title": "AI Innovation Research Engineer New Grad \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "LPL Financial Holdings",
+   "title": "Data Engineering New Grad",
+   "location": "Austin, TX Fort Mill, SC Charlotte, NC",
+   "country": "United States",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Data Engineering"
+   ]
+  },
+  {
+   "company": "Goaly",
+   "title": "AI Research Scientist \u2013 Early Career \ud83c\udf93",
+   "location": "Palo Alto, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/goaly/ffc80152-df35-45d6-8c2c-36ea8b67eb37/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Large Language Model Inference System Engineer New Grad - Applied Machine Learning",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7667726338627356933/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "ByteDance",
+   "title": "Research Scientist New Grad - Multi-modal Agentic Databases \ud83c\udf93",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7665104241446652213/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "ByteDance",
+   "title": "Research Scientist New Grad - Computational Imaging \ud83c\udf93",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://jobs.bytedance.com/en/position/7665836153219959093/detail?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Research Scientist New Grad - Robotics Research \ud83c\udf93",
+   "location": "Seattle, WA",
+   "country": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "NCR Atleos",
+   "title": "Junior Software Engineer - Data Analytics & Insights",
+   "location": "Dundee, UK",
+   "country": "",
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Analytics"
+   ]
+  },
+  {
+   "company": "Backbone Systems",
+   "title": "Founding Engineer - Applied Research",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/backbone/cbfce5dc-e2c7-452e-bb23-2dac1198df7d/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Xterra AI",
+   "title": "Founding Research Scientist",
+   "location": "SF",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/xterra%20ai/468e9870-0d18-468c-8fad-241b1a7566c0/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Preference Model",
+   "title": "Member of Technical Staff New Grad - Machine Learning Capabilities \ud83c\udf93",
+   "location": "Seattle, WA Toronto, ON, Canada SF",
+   "country": "Canada",
+   "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Machine Learning"
+   ]
+  },
+  {
+   "company": "Micron Technology",
+   "title": "New College Grad - Product Yield Enhancement Engineer - High Bandwidth Memory",
+   "location": "Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Yield-Enhancement-Engineer--HBM_JR104805?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Snowflake",
+   "title": "AI Research Scientist New Grad - Agents & Reinforcement Learning \ud83c\udf93",
+   "location": "Bellevue, WA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "AMERICAN SYSTEMS",
+   "title": "Junior Operations Research Analyst",
+   "location": "Arlington County, Arlington, VA",
+   "country": "United States",
+   "url": "https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Susquehanna International Group",
+   "title": "Trading System Engineer New Grad",
+   "location": "Bala Cynwyd, PA",
+   "country": "United States",
+   "url": "https://careers-sig.icims.com/jobs/11349/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Susquehanna International Group",
+   "title": "Quantitative Strategy Developer New Grad",
+   "location": "Bala Cynwyd, PA",
+   "country": "United States",
+   "url": "https://careers-sig.icims.com/jobs/11321/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "iSAM",
+   "title": "Quantitative Research New Grad - PhD Graduate \ud83c\udf93",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://job-boards.eu.greenhouse.io/isam/jobs/4940752101?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Akuna Capital University",
+   "title": "Junior Quantitative Researcher",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Akuna Capital University",
+   "title": "Junior Quantitative Developer & Strategist",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Old Mission",
+   "title": "Quantitative Trader New Grad",
+   "location": "London, UK",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Citadel Securities",
+   "title": "Quantitative Trader \u2013 University Graduate",
+   "location": "Miami, FL",
+   "country": "United States",
+   "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-miami/?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Citadel Securities",
+   "title": "Quantitative Trader \u2013 University Graduate",
+   "location": "NYC",
+   "country": "",
+   "url": "https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Citadel",
+   "title": "Quantitative Research Analyst University Graduate",
+   "location": "Greenwich, CT Miami, FL NYC",
+   "country": "",
+   "url": "https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-us/?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TransMarket Group",
+   "title": "Junior Quantitative Trader",
+   "location": "Chicago, IL",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151574007?gh_jid=5151574007&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TechInsights",
+   "title": "Circuit Analyst New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://techinsights.applytojob.com/apply/ycOBoo1em8/Circuit-Analyst-New-Grad-Opportunity?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Embedded Software Engineer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Sopra Steria",
+   "title": "FPGA Verification Engineer \u2013 Entry Level",
+   "location": "East Hartford, CT",
+   "country": "United States",
+   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160220699?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ultima Genomics",
+   "title": "Firmware Engineer 1",
+   "location": "Fremont, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Ultra Intelligence and Communications",
+   "title": "FPGA/Firmware Engineer New Grad",
+   "location": "Maidenhead, UK",
+   "country": "",
+   "url": "https://ultra.wd3.myworkdayjobs.com/uiccareers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-2?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Ultra",
+   "title": "FPGA/Firmware Engineer New Grad",
+   "location": "Maidenhead, UK",
+   "country": "",
+   "url": "https://ultra.wd3.myworkdayjobs.com/ultra-careers/job/Maidenhead-GBR/Graduate-FPGA-Firmware-Engineer_REQ-12553-3?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Draper",
+   "title": "Software Engineer 1",
+   "location": "Cambridge, MA",
+   "country": "United States",
+   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr_JR003108?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Shield AI",
+   "title": "Autonomous Software Engineer New Grad",
+   "location": "San Diego, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Broadcom",
+   "title": "Physical Design Engineer New Grad - ASIC Products Division (APD)",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R027516?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Voyager Technologies",
+   "title": "Electrical Hardware Engineer 1",
+   "location": "Pittsburgh, PA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4455215009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "TSC",
+   "title": "Junior Software Engineer",
+   "location": "Arlington County, Arlington, VA",
+   "country": "United States",
+   "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Electrical Production Support REA Engineer 1",
+   "location": "Huntsville, AL",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-315--315-Bob-Heath-Dr--BOB-HEATH/Electrical-Production-Support-REA-Engineer-I---Onsite_01885401?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Routing/IP Software Engineer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SambaNova Systems",
+   "title": "Post-Silicon Validation Engineer New Grad",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Rendezvous Robotics",
+   "title": "Flight Software Engineer \u2013 Early Career",
+   "location": "Golden, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Micron Technology",
+   "title": "DRAM Product Development Engineer New Grad",
+   "location": "Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer-DRAM-Product-Development-Engineer_JR114840?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Graduate Electrical Hardware Engineer 1",
+   "location": "Chippewa Falls, WI",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Graduate-Electrical-Hdwr-Engineer-I_1213433?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Meta",
+   "title": "ASIC Engineer New Grad - Performance Architecture and Modeling",
+   "location": "Austin, TX Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://www.metacareers.com/jobs/4596319193960098?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "GE Aerospace",
+   "title": "Entry Level FPGA Design/Verification Engineer",
+   "location": "Grand Rapids, MI",
+   "country": "United States",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Grand-Rapids/Entry-Level---FPGA-Design-Verification-Engineer_R5041307-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Brain Corp",
+   "title": "Embedded Software Engineer 1 - Firmware",
+   "location": "San Diego, CA",
+   "country": "United States",
+   "url": "https://www.braincorp.com/open-positions?gh_jid=8879726002&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Freeform",
+   "title": "FPGA Engineer New Grad",
+   "location": "LA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8016243003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "General Dynamics Mission Systems",
+   "title": "Embedded Software Engineer Entry Level",
+   "location": "Bloomington, MN",
+   "country": "United States",
+   "url": "https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Sierra Space",
+   "title": "Software Engineer 1 - Flight Software",
+   "location": "Centennial, CO Louisville, CO",
+   "country": "United States",
+   "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Software-Engineer-I---Flight-Software_R26391-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Mach Industries",
+   "title": "Software Engineer New Grad",
+   "location": "Huntington Beach, CA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/machindustries/jobs/4390274009?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "AeroVironment",
+   "title": "Software Engineer 1 (Embedded)",
+   "location": "Moorpark, CA",
+   "country": "United States",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineer--EMB--I_9054?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Electrical Engineer 1 - Hardware Engineering",
+   "location": "Tucson, AZ",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-928--1151-E-Hermans-Rd--MULTI-PURPOSE-FAC-928/Electrical-Engineer-I---Hardware-Engineering_01879465?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Micron Technology",
+   "title": "Semiconductor Design Engineer New Grad - DRAM Products Group",
+   "location": "Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Semiconductor-Design-Engineer--DRAM-Products-Group_JR114119?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "title": "Electrical Hardware Engineer 1 Graduate",
+   "location": "Chippewa Falls, WI",
+   "country": "United States",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Hardware-Engineer-I---Graduate_1213428?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Micron Technology",
+   "title": "Design Validation Product Engineer New Grad - Engineering - HIG HBM PSE Design Validation",
+   "location": "Boise, ID",
+   "country": "United States",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---ENG--HIG-HBM-PSE-Design-Validation_JR112995?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Anduril",
+   "title": "Early Career Firmware Engineer",
+   "location": "Costa Mesa, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Microchip Technology",
+   "title": "Product/Test Engineer 1 - Networking & Connectivity Solutions",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/TX---Austin---Park-Centre/Engineer-I-Product-Test_R4032-26?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Eaton",
+   "title": "Junior Software Engineer - Research & Development Engineering",
+   "location": "Wimborne Minster, Wimborne, UK",
+   "country": "",
+   "url": "https://eaton.eightfold.ai/careers/job/687239270493?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Receiver \u2013 Exciter - & Processing Architecture Software Engineer I",
+   "location": "Marlborough, MA",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Receiver--Exciter----Processing-Architecture-Software-Engineer-I---Onsite_01873475?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Lattice Semiconductor",
+   "title": "Junior BMC Firmware Engineer",
+   "location": "Duluth, GA",
+   "country": "United States",
+   "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-102808?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": [
+    "Embedded Systems"
+   ]
+  },
+  {
+   "company": "Stanley Black & Decker",
+   "title": "Software Engineer 1 - Motor Control",
+   "location": "Towson, MD",
+   "country": "United States",
+   "url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Engineer-1--Software-Engineering---Motor-Control_REQ-1000052383?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Silicon Laboratories",
+   "title": "Software Engineer 1 - RAIL team \ud83c\udf93",
+   "location": "Austin, TX",
+   "country": "United States",
+   "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Flight Control Software Engineer 1",
+   "location": "Cedar Rapids, IA",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "RTX",
+   "title": "Flight Control Software Engineer 1",
+   "location": "Cedar Rapids, IA",
+   "country": "United States",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Vermeer",
+   "title": "Embedded Software Engineer 1 - Engineering Development Program",
+   "location": "Pella, IA",
+   "country": "United States",
+   "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Plant-7--West-Segment-Office/Engineer-I---Embedded-Software-Engineer--Engineering-Development-Program-2027-_REQ-22180?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Software Developer New Grad",
+   "location": "Atlanta, GA",
+   "country": "United States",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Developer---New-Grad_R031608?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Blue Origin",
+   "title": "Avionics / Embedded Software Engineer 1 - 2027 Starts",
+   "location": "7 locations Seattle, WA LA Cape Canaveral, FL Kent, WA Denver, CO Huntsville, AL Van Horn, TX",
+   "country": "United States",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "True Anomaly",
+   "title": "Flight Software Engineer 1 New Grad",
+   "location": "Long Beach, CA Denver, CO",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221572007?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Freeform",
+   "title": "Software Engineer New Grad - Summer 2027",
+   "location": "LA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Blue Origin",
+   "title": "ASIC Engineer - Early Career",
+   "location": "Washington California Texas",
+   "country": "",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/ASIC-Engineer---Early-Career_R70802?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Applied Intuition",
+   "title": "Embedded Software Engineer New Grad",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software - Starlink",
+   "location": "Palo Alto, CA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "SpaceX",
+   "title": "Software Engineer New Grad - Software",
+   "location": "Redmond, WA",
+   "country": "United States",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "General Matter",
+   "title": "Software Engineer New Grad",
+   "location": "LA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/generalmatter/jobs/5375987008?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Persimmons.ai",
+   "title": "Silicon Design Engineer New Grad - AI-Driven",
+   "location": "San Jose, CA",
+   "country": "United States",
+   "url": "https://apply.workable.com/persimmons-ai/j/36B8626D97/apply?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Photonic Card Software Developer New Grad",
+   "location": "Ottawa, ON, Canada",
+   "country": "Canada",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Freeform",
+   "title": "Software Engineer New Grad",
+   "location": "LA",
+   "country": "United States",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7826634003?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Oracle",
+   "title": "Systems Software Engineer 1",
+   "location": "United States",
+   "country": "United States",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340728?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Cerebras",
+   "title": "Software Engineer New Grad",
+   "location": "Sunnyvale, CA",
+   "country": "United States",
+   "url": "https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Ciena",
+   "title": "Software Engineer New Grad",
+   "location": "Atlanta, GA",
+   "country": "United States",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  },
+  {
+   "company": "Icon",
+   "title": "Founding Engineer",
+   "location": "NYC",
+   "country": "",
+   "url": "https://jobs.ashbyhq.com/icon/8de569c7-814f-4ffe-9c21-a92d7b806be2/application?utm_source=Simplify&ref=Simplify",
+   "age_days": 30,
+   "skills": []
+  }
+ ]
+}

@@ -47,3 +47,21 @@ Small, deliberate choices made while building. One line each.
   (Remotive, Arbeitnow, Adzuna, JSearch, recruiter posts) keep their real link; `services/links.clean_url`
   drops anything that is not a plain http(s) URL, on ingest and on serialisation, and startup clears
   placeholders left by older builds.
+- **Real postings come from a public GitHub feed, snapshotted into the repo.** This build must run
+  keyless and, in this environment, only `github.com` / `api.github.com` / package registries are
+  reachable — `remotive.com` and `arbeitnow.com` are blocked, so their adapters stay in the app for
+  normal deployments but cannot be exercised here. The
+  [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) feed is MIT
+  licensed, rebuilt daily from employers' own ATS links, and readable through the GitHub contents API
+  without a key. `seed/market_jobs.json` is a snapshot (503 open roles, commit recorded) so the app
+  works with no network; `POST /api/v1/jobs/market/refresh` re-pulls it live and `scripts/fetch_market_jobs.py`
+  does the same offline.
+- **Live postings are matched on the evidence they publish, never on invented requirements.** The feed
+  ships role, employer, location and apply URL — no description. Such rows are `detail_level = "title"`:
+  the experience and education terms are dropped and the remaining weights (semantic, skills, location)
+  are renormalised, because scoring them against requirements nobody published would be fabrication.
+  Rich sample ads keep the full five-term formula. The two populations also get separate TF-IDF spaces,
+  so 500 short titles cannot distort the similarity scale of the 60 full job descriptions.
+- **Seeded sample postings stay.** They are the only ads with full descriptions, so they still carry the
+  ATS/roadmap/what-if demos. Every surface labels the two sources and offers a filter (`real_only`,
+  `sample_only`, `Real postings only`), and Matches opens on real postings when the feed is present.

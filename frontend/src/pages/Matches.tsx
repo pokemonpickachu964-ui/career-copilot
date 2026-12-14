@@ -16,22 +16,32 @@ export default function Matches() {
   const [explain, setExplain] = useState<{ job: Job; data: Explain } | null>(null);
   const [explainError, setExplainError] = useState("");
   const [ranker, setRanker] = useState<string>("weighted");
+  const [scope, setScope] = useState<"live" | "sample" | "all">("live");
 
   const load = useCallback(async () => {
     setLoading(true);
     setError("");
     try {
-      const [page, stats] = await Promise.all([api.matches({ limit: 40, min_score: minScore }), api.matchSummary()]);
+      const [page, stats] = await Promise.all([
+        api.matches({
+          limit: 40,
+          min_score: minScore,
+          real_only: scope === "live" ? true : undefined,
+          sample_only: scope === "sample" ? true : undefined,
+        }),
+        api.matchSummary(),
+      ]);
       setJobs(page.items);
       setNeedsResume(page.needs_resume);
       setMessage(page.message ?? "");
       setSummary(stats);
+      if (scope === "live" && (stats.live_count ?? 0) === 0) setScope("all");
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Could not load matches.");
     } finally {
       setLoading(false);
     }
-  }, [minScore]);
+  }, [minScore, scope]);
 
   useEffect(() => {
     void load();
@@ -100,6 +110,31 @@ export default function Matches() {
           />
         </div>
       </header>
+
+      <div className="flex flex-wrap items-center gap-2">
+        {([
+          ["live", `Real postings${summary?.live_count ? ` (${summary.live_count})` : ""}`],
+          ["sample", `Sample data${summary?.sample_count ? ` (${summary.sample_count})` : ""}`],
+          ["all", "Everything"],
+        ] as const).map(([key, label]) => (
+          <button
+            key={key}
+            type="button"
+            onClick={() => setScope(key)}
+            className={scope === key ? "btn-primary text-xs" : "btn-ghost text-xs"}
+            aria-pressed={scope === key}
+          >
+            {label}
+          </button>
+        ))}
+        <span className="text-xs text-slate-500 dark:text-slate-400">
+          {scope === "live"
+            ? "Open postings pulled from a live public feed, ranked against your resume."
+            : scope === "sample"
+              ? "The 60 synthetic postings used for the scripted demo."
+              : "Both sources together."}
+        </span>
+      </div>
 
       {summary && (
         <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

@@ -35,14 +35,22 @@ async def lifespan(app: FastAPI):
         from app.services import engine as match_engine
 
         from app.models import Resume
+        from app.services import matching
         from app.services.report import build_and_store
 
         for seeker in db.query(User).filter(User.role == "jobseeker").all():
             for resume in db.query(Resume).filter(Resume.user_id == seeker.id).all():
                 if not resume.ats_score:
                     build_and_store(db, seeker, resume, None)
-            if db.query(Match).filter(Match.user_id == seeker.id).first() is None:
+            if match_engine.stale(db, seeker):
                 match_engine.recompute_matches(db, seeker)
+        version_file = DATA_DIR / "scoring.version"
+        current = version_file.read_text().strip() if version_file.exists() else ""
+        if current != matching.SCORING_VERSION:
+            rebuilt = match_engine.recompute_all(db)
+            version_file.write_text(matching.SCORING_VERSION)
+            log.info("scoring_rebuilt", extra={"extra_fields": {"version": matching.SCORING_VERSION,
+                                                               "matches": rebuilt}})
         log.info("startup_ok", extra={"extra_fields": {"seeded": summary,
                                                       "demo_mode": settings.DEMO_MODE}})
     except Exception:  # noqa: BLE001 - a seeding problem must not stop the API
@@ -110,6 +118,12 @@ def _ranker_info() -> dict:
         return {"active": "weighted", "fallback": "weighted"}
 
 
+def _market_info() -> dict:
+    from app.services import market
+
+    return market.info()
+
+
 @app.get("/api/meta", tags=["meta"])
 def meta():
     return {
@@ -119,6 +133,7 @@ def meta():
         "llm_enabled": bool(settings.LLM_BASE_URL and settings.LLM_API_KEY and settings.LLM_MODEL),
         "embedding_provider": "provider" if (settings.EMBEDDING_MODEL and settings.LLM_API_KEY) else "tfidf",
         "ranker": _ranker_info(),
+        "market": _market_info(),
         "demo_accounts": [
             {"role": "jobseeker", "email": "demo.jobseeker@careercopilot.dev"},
             {"role": "recruiter", "email": "demo.recruiter@careercopilot.dev"},

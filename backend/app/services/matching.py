@@ -8,7 +8,15 @@ WEIGHTS = {"semantic": 0.35, "skill": 0.25, "experience": 0.15, "education": 0.1
 RANK_WEIGHTS = {"match": 0.85, "recency": 0.07, "salary": 0.05, "trust": 0.03}
 RELATED_CREDIT = 0.5
 SOURCE_TRUST = {"seed": 0.70, "remotive": 0.90, "arbeitnow": 0.85, "adzuna": 0.80,
-                "jsearch": 0.80, "recruiter": 1.00, "employer": 1.00}
+                "jsearch": 0.80, "recruiter": 1.00, "employer": 1.00, "simplify-newgrad": 0.90}
+
+# A live feed often ships only the role title and the apply link. Scoring a posting like that with the
+# experience/education terms would invent requirements the employer never stated, so those weights are
+# dropped and the remaining evidence is renormalised. `detail_level` says which mode was used.
+TITLE_ONLY_WEIGHTS = ("semantic", "skill", "location")
+
+# Bump when the scoring rules change: stored matches are then rebuilt once at startup.
+SCORING_VERSION = "3"
 
 EDU_LEVELS = [
     (5, re.compile(r"\bph\.?\s?d\b|doctorate", re.I)),
@@ -89,6 +97,16 @@ def location_fit(job_country: str, is_remote: bool, visa: bool, target_countries
     return 0.0
 
 
+# Feeds that publish only the role, employer and apply link. They are matched on the evidence they
+# actually provide, never against requirements we made up for them.
+TITLE_ONLY_SOURCES = {"simplify-newgrad"}
+
+
+def detail_level(job) -> str:
+    """'full' when the posting carries a real description, 'title' when it is role + link only."""
+    return "title" if getattr(job, "source", "") in TITLE_ONLY_SOURCES else "full"
+
+
 def compute_match(
     *,
     resume_text: str,
@@ -112,7 +130,14 @@ def compute_match(
         "education": round(edu, 3),
         "location": round(loc, 3),
     }
-    match_score = round(100 * sum(WEIGHTS[k] * v for k, v in parts.items()), 1)
+    level = detail_level(job)
+    if level == "title":
+        weights = {k: WEIGHTS[k] for k in TITLE_ONLY_WEIGHTS}
+        total = sum(weights.values())
+        score = sum(weights[k] * parts[k] for k in weights) / total
+    else:
+        score = sum(WEIGHTS[k] * v for k, v in parts.items())
+    match_score = round(100 * score, 1)
     return {
         "semantic_score": parts["semantic"],
         "skill_score": parts["skill"],
@@ -122,6 +147,7 @@ def compute_match(
         "match_score": match_score,
         "matched_skills": matched,
         "missing_skills": missing,
+        "detail_level": level,
     }
 
 

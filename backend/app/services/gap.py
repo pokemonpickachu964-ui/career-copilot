@@ -56,7 +56,10 @@ def project_for(skill: str) -> str:
 def build_roadmap(parsed: dict, target_role: str, jobs: list, llm_wording: dict | None = None) -> dict:
     role = (target_role or "").strip() or "Software Engineer"
     top_jobs = role_jobs(jobs, role)
-    prevalence = skill_prevalence(top_jobs)
+    # Skill prevalence needs postings that actually state requirements. Title-only feed rows cannot,
+    # so they only count as evidence when nothing richer exists for this role.
+    detailed = [job for job in top_jobs if matching.detail_level(job) == "full"]
+    prevalence = skill_prevalence(detailed or top_jobs)
     have = set(skilldict.normalize_list(parsed.get("skills") or []))
     have_lower = {s.lower() for s in have}
     related = {r.lower() for r in skilldict.related_skills(list(have))}

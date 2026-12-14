@@ -1,7 +1,7 @@
 """Glue: resume -> matches (stored), ranking (computed per request)."""
 from collections import defaultdict
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.models import Job, Match, Resume, User
@@ -38,6 +38,21 @@ def active_jobs(db: Session) -> list[Job]:
     return list(db.scalars(select(Job).where(Job.active.is_(True)).order_by(Job.id)).all())
 
 
+def recompute_all(db: Session) -> int:
+    """Rebuild every jobseeker's matches (used after a scoring-rule change or a feed refresh)."""
+    total = 0
+    for user in db.scalars(select(User).where(User.role == "jobseeker")).all():
+        total += recompute_matches(db, user)
+    return total
+
+
+def stale(db: Session, user: User) -> bool:
+    """True when this user's stored matches no longer cover every active job."""
+    active = db.scalar(select(func.count()).select_from(Job).where(Job.active.is_(True))) or 0
+    have = db.scalar(select(func.count()).select_from(Match).where(Match.user_id == user.id)) or 0
+    return active != have
+
+
 def recompute_matches(db: Session, user: User) -> int:
     resume = latest_resume(db, user)
     if resume is None:
@@ -47,16 +62,24 @@ def recompute_matches(db: Session, user: User) -> int:
     jobs = active_jobs(db)
     if not jobs:
         return 0
-    embedder = build_embedder()
-    if hasattr(embedder, "vectorizer"):
-        embedder = embedder_for([job_document(job) for job in jobs])
-    else:
-        embedder.fit([job_document(job) for job in jobs])
+    groups = defaultdict(list)
+    for job in jobs:
+        groups[matching.detail_level(job)].append(job)
+    embedders = {}
+    for level, group in groups.items():
+        docs = [job_document(job) for job in group]
+        embedder = build_embedder()
+        if hasattr(embedder, "vectorizer"):
+            embedder = embedder_for(docs)
+        else:
+            embedder.fit(docs)
+        embedders[level] = embedder
 
     existing = {m.job_id: m for m in db.scalars(select(Match).where(Match.user_id == user.id)).all()}
     count = 0
     for job in jobs:
-        semantic = embedder.score(text[:4000], job_document(job))
+        level = matching.detail_level(job)
+        semantic = embedders[level].score(text[:4000], job_document(job))
         result = matching.compute_match(resume_text=text, parsed=parsed, profile=user, job=job, semantic=semantic)
         row = existing.get(job.id)
         if row is None:
@@ -65,6 +88,10 @@ def recompute_matches(db: Session, user: User) -> int:
         for field, value in result.items():
             setattr(row, field, value)
         count += 1
+    active_ids = {job.id for job in jobs}
+    for job_id, row in existing.items():
+        if job_id not in active_ids:
+            db.delete(row)
     db.commit()
     return count
 

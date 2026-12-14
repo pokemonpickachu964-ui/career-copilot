@@ -131,5 +131,8 @@ def embedder_for(job_texts: list[str]) -> Embedder:
 
     if not job_texts:
         return TfidfEmbedder()
-    key = str(len(job_texts)) + str(sum(len(t) for t in job_texts))
+    import hashlib
+
+    digest = hashlib.sha1("".join(job_texts)[:8000].encode("utf-8")).hexdigest()[:12]
+    key = f"{len(job_texts)}-{sum(len(t) for t in job_texts)}-{digest}"
     return _cached(key, json.dumps(job_texts[:400]))

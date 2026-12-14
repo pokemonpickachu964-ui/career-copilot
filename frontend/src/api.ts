@@ -226,6 +226,8 @@ export interface Job {
   url: string;
   posted_at: string | null;
   is_sample: boolean;
+  is_live: boolean;
+  detail_level: "full" | "title";
   match_score?: number;
   matched_skills?: string[];
   missing_skills?: string[];
@@ -263,6 +265,8 @@ export interface MatchPage {
 
 export interface MatchSummary {
   count: number;
+  live_count?: number;
+  sample_count?: number;
   average: number;
   above_70: number;
   above_50: number;
@@ -411,6 +415,14 @@ export const api = {
     return get<MatchPage>(`/v1/matches?${query.toString()}`);
   },
   matchSummary: () => get<MatchSummary>("/v1/matches/summary"),
+  marketInfo: () =>
+    get<{ source: string; feed: string | null; commit: string; fetched_at: string | null; count: number; licence?: string; license?: string; note: string; active_in_db: number }>(
+      "/v1/jobs/market/info",
+    ),
+  refreshMarket: () =>
+    post<{ ok: boolean; reason?: string; added?: number; count?: number; fetched_at?: string | null; active_in_db?: number }>(
+      "/v1/jobs/market/refresh",
+    ),
   recompute: () => post<{ recomputed: number }>("/v1/matches/recompute"),
 
   roadmap: (target_role: string) => post<Roadmap>("/v1/gap/roadmap", { target_role }),

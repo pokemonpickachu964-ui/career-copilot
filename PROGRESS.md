@@ -60,3 +60,14 @@ Notes:
 - Jobs page "Original posting" link: seeded sample postings are synthetic, so they no longer carry a
   placeholder `example.com` URL. Real ingested listings keep theirs; `services/links.py` sanitises both
   directions and startup sweeps old placeholders out of the database.
+
+### Real market postings (user request)
+- Live feed adapter (`services/market.py`, `market_feed.py`), committed snapshot of 503 open roles from
+  the MIT-licensed SimplifyJobs list, startup seeding with retirement of dropped rows, and
+  `POST /api/v1/jobs/market/refresh` (verified pulling through the network from the running server).
+- Honest matching for title-only rows: `detail_level="title"` renormalises over semantic/skills/location
+  and drops unpublished experience/education terms; separate TF-IDF space per detail level.
+- UI: Matches scope chips (Real postings / Sample data / Everything, live by default), Jobs
+  "Real postings only", live badges and apply links, title-level note on the job page, feed card in
+  Settings with refresh.
+- Tests 51 -> 57 (parsing, company cap, mapping, detail level, weights, seeded API + filters).

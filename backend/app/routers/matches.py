@@ -17,6 +17,8 @@ def list_matches(
     country: str | None = Query(default=None, max_length=80),
     remote: bool | None = Query(default=None),
     visa: bool | None = Query(default=None),
+    real_only: bool = Query(default=False, description="only postings that exist in the market"),
+    sample_only: bool = Query(default=False, description="only the synthetic demo postings"),
     db: Session = Depends(get_db),
     user: User = Depends(current_user),
 ):
@@ -32,6 +34,10 @@ def list_matches(
         rows = [r for r in rows if bool(r["job"].is_remote) is remote]
     if visa is not None:
         rows = [r for r in rows if bool(r["job"].visa_sponsorship) is visa]
+    if real_only:
+        rows = [r for r in rows if getattr(r["job"], "source", "seed") != "seed"]
+    if sample_only:
+        rows = [r for r in rows if getattr(r["job"], "source", "seed") == "seed"]
     rows = [r for r in rows if r["match"]["match_score"] >= min_score][:limit]
     items = []
     for row in rows:
@@ -59,8 +65,11 @@ def summary(db: Session = Depends(get_db), user: User = Depends(current_user)):
         return {"count": 0, "average": 0.0, "above_70": 0, "above_50": 0, "best": None}
     scores = [r["match"]["match_score"] for r in rows]
     best = max(rows, key=lambda r: r["match"]["match_score"])
+    live = [r for r in rows if getattr(r["job"], "source", "seed") != "seed"]
     return {
         "count": len(scores),
+        "live_count": len(live),
+        "sample_count": len(scores) - len(live),
         "average": round(sum(scores) / len(scores), 1),
         "above_70": sum(1 for s in scores if s >= 70),
         "above_50": sum(1 for s in scores if s >= 50),

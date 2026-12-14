@@ -9,9 +9,10 @@ from app.auth import current_user, require_role
 from app.db import get_db
 from app.models import Job, Match, User
 from app.schemas import JobOut
-from app.services import engine, links
+from app.services import engine, links, matching
 
 router = APIRouter(prefix="/jobs", tags=["jobs"])
+LIVE_SOURCES = {"simplify-newgrad", "remotive", "arbeitnow", "adzuna", "jsearch"}
 log = logging.getLogger("careercopilot.jobs")
 
 
@@ -27,6 +28,8 @@ def serialize(job: Job, match: Match | None = None) -> dict:
         active=bool(job.active),
     ).model_dump()
     data["is_sample"] = job.source == "seed"
+    data["is_live"] = job.source in LIVE_SOURCES
+    data["detail_level"] = matching.detail_level(job)
     if match is not None:
         data["match_score"] = match.match_score
         data["matched_skills"] = match.matched_skills or []
@@ -39,6 +42,7 @@ def list_jobs(
     country: str | None = Query(default=None, max_length=80),
     remote: bool | None = Query(default=None),
     visa: bool | None = Query(default=None),
+    real_only: bool = Query(default=False, description="hide the synthetic sample postings"),
     role: str | None = Query(default=None, max_length=120),
     experience: float | None = Query(default=None, ge=0, le=50),
     salary: float | None = Query(default=None, ge=0),
@@ -65,6 +69,8 @@ def list_jobs(
         stmt = stmt.where(or_(Job.salary_max >= salary, Job.salary_max.is_(None)))
     if source:
         stmt = stmt.where(Job.source == source)
+    if real_only:
+        stmt = stmt.where(Job.source != "seed")
     total = db.scalar(select(func.count()).select_from(stmt.subquery())) or 0
     rows = db.scalars(stmt.order_by(Job.posted_at.desc()).offset((page - 1) * page_size).limit(page_size)).all()
     matches = {m.job_id: m for m in db.scalars(select(Match).where(Match.user_id == user.id)).all()}
@@ -118,3 +124,31 @@ def explain_job(job_id: int, db: Session = Depends(get_db), user: User = Depends
         engine.recompute_matches(db, user)
         match = db.scalars(select(Match).where(Match.user_id == user.id, Match.job_id == job.id)).first()
     return engine.explain(match, job)
+
+
+@router.get("/market/info")
+def market_info(db: Session = Depends(get_db), user: User = Depends(current_user)):
+    """What the real-postings feed currently holds."""
+    from app.services import market
+
+    live = db.scalar(select(func.count()).select_from(Job)
+                     .where(Job.active.is_(True), Job.source != "seed")) or 0
+    return {**market.info(), "active_in_db": live}
+
+
+@router.post("/market/refresh")
+def market_refresh(db: Session = Depends(get_db), user: User = Depends(current_user)):
+    """Re-pull the live feed, upsert it and re-rank this user's matches."""
+    from app.seed_db import seed_market
+    from app.services import market
+
+    result = market.refresh()
+    if not result.get("ok"):
+        return {"ok": False, "reason": result.get("reason", "feed unavailable"), **market.info()}
+    added = seed_market(db)
+    engine.recompute_matches(db, user)
+    active = db.scalar(select(func.count()).select_from(Job)
+                       .where(Job.active.is_(True), Job.source != "seed")) or 0
+    log.info("market_refresh", extra={"extra_fields": {"added": added, "active": active}})
+    return {"ok": True, "added": added, "count": result.get("count"),
+            "active_in_db": active, **market.info()}

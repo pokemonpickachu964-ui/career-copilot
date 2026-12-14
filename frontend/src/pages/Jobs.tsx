@@ -17,6 +17,7 @@ export default function Jobs() {
     visa: false,
     experience: "",
     salary: "",
+    realOnly: false,
     page: 1,
   });
 
@@ -31,6 +32,7 @@ export default function Jobs() {
         visa: filters.visa ? true : undefined,
         experience: filters.experience || undefined,
         salary: filters.salary || undefined,
+        real_only: filters.realOnly ? true : undefined,
         page: filters.page,
         page_size: 12,
       });
@@ -139,6 +141,15 @@ export default function Jobs() {
               onChange={(event) => setFilters({ ...filters, visa: event.target.checked, page: 1 })}
             />
             {s.jobs.visa}
+          </label>
+          <label className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-200">
+            <input
+              type="checkbox"
+              className="h-4 w-4 rounded border-slate-300 text-indigo-600"
+              checked={filters.realOnly}
+              onChange={(event) => setFilters({ ...filters, realOnly: event.target.checked, page: 1 })}
+            />
+            {s.jobs.realOnly}
           </label>
         </div>
       </section>

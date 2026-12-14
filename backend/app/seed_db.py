@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.auth import hash_password
 from app.models import Job, Resume, Skill, User
-from app.services import parser, textract
+from app.services import market, parser, textract
 from app.services.links import is_external_url
 from app.services.resume_files import ensure_sample_resumes
 from seed.jobs import build_jobs
@@ -62,6 +62,45 @@ def seed_jobs(db: Session) -> int:
     return added
 
 
+def seed_market(db: Session) -> int:
+    """Upsert the real, live postings snapshot. Retires rows the feed has stopped listing."""
+    from datetime import datetime, timedelta, timezone
+
+    rows = market.rows()
+    if not rows:
+        return 0
+    existing = {(j.source, j.source_id): j
+                for j in db.scalars(select(Job).where(Job.source == market.SOURCE)).all()}
+    added = 0
+    for data in rows:
+        row = existing.get((data["source"], data["source_id"]))
+        if row is None:
+            row = Job(**data)
+            db.add(row)
+            existing[(data["source"], data["source_id"])] = row
+            added += 1
+        else:
+            for field, value in data.items():
+                setattr(row, field, value)
+    # anything the current snapshot no longer lists is retired: the feed moves old rows out daily
+    current = {(data["source"], data["source_id"]) for data in rows}
+    cutoff = datetime.now(timezone.utc) - timedelta(days=market.MAX_AGE_DAYS)
+    retired = 0
+    for key, row in existing.items():
+        posted = row.posted_at
+        if posted is not None and posted.tzinfo is None:
+            posted = posted.replace(tzinfo=timezone.utc)
+        fresh = bool(posted) and posted >= cutoff
+        active = fresh and key in current
+        if row.active and not active:
+            retired += 1
+        row.active = active
+    if retired:
+        log.info("market_retired", extra={"extra_fields": {"count": retired}})
+    db.commit()
+    return added
+
+
 def seed_applications_feedback(db: Session, user: User, jobs: list[Job]) -> None:
     from app.models import Application, Feedback
 
@@ -104,7 +143,8 @@ def _ensure_user(db: Session, account: dict, resume_files: dict[str, Path]) -> t
 
 
 def seed_demo(db: Session) -> dict:
-    summary = {"skills": seed_skills(db), "jobs": seed_jobs(db), "users": 0, "resumes": 0}
+    summary = {"skills": seed_skills(db), "jobs": seed_jobs(db), "market": seed_market(db),
+               "users": 0, "resumes": 0}
     resume_files = ensure_sample_resumes()
     resume_lookup = {name: path for name, path in resume_files.items()}
 

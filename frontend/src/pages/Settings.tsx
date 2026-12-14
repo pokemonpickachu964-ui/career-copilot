@@ -16,6 +16,11 @@ export default function Settings() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [confirmOpen, setConfirmOpen] = useState(false);
+  const [market, setMarket] = useState<{
+    feed: string | null; commit: string; fetched_at: string | null; count: number; active_in_db?: number; note: string;
+  } | null>(null);
+  const [marketBusy, setMarketBusy] = useState(false);
+  const [marketMsg, setMarketMsg] = useState("");
   const [confirmText, setConfirmText] = useState("");
   const [meta, setMeta] = useState<{
     llm_enabled: boolean;
@@ -36,7 +41,22 @@ export default function Settings() {
         }),
       )
       .catch(() => setMeta(null));
+    api.marketInfo().then(setMarket).catch(() => setMarket(null));
   }, []);
+
+  async function refreshFeed() {
+    setMarketBusy(true);
+    setMarketMsg("");
+    try {
+      const result = await api.refreshMarket();
+      setMarketMsg(result.ok ? `Refreshed: ${result.count} live postings.` : `Feed unreachable (${result.reason}). Keeping the bundled snapshot.`);
+      setMarket(await api.marketInfo());
+    } catch (err) {
+      setMarketMsg(err instanceof ApiError ? err.message : "Refresh failed.");
+    } finally {
+      setMarketBusy(false);
+    }
+  }
 
   useEffect(() => {
     if (user) {
@@ -144,6 +164,44 @@ export default function Settings() {
             </button>
           </div>
         </form>
+      </section>
+
+      <section className="card p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="section-title">Real postings feed</h2>
+          <button type="button" className="btn-ghost text-xs" onClick={refreshFeed} disabled={marketBusy}>
+            {marketBusy ? "Refreshing…" : "Refresh from source"}
+          </button>
+        </div>
+        <dl className="mt-3 grid gap-2 text-sm sm:grid-cols-2">
+          <div>
+            <dt className="label">Source</dt>
+            <dd className="break-all">{market?.feed ?? "—"}</dd>
+          </div>
+          <div>
+            <dt className="label">Live postings</dt>
+            <dd>
+              {market?.active_in_db ?? market?.count ?? 0} open roles{" "}
+              <Badge tone="green">real apply links</Badge>
+            </dd>
+          </div>
+          <div>
+            <dt className="label">Snapshot</dt>
+            <dd>
+              {market?.fetched_at ? new Date(market.fetched_at).toLocaleString() : "—"}{" "}
+              <span className="text-xs text-slate-500 dark:text-slate-400">commit {market?.commit || "—"}</span>
+            </dd>
+          </div>
+          <div>
+            <dt className="label">How it is used</dt>
+            <dd className="text-xs">{market?.note ?? "Each row keeps the employer's own apply URL."}</dd>
+          </div>
+        </dl>
+        {marketMsg && (
+          <p className="mt-3 rounded-lg bg-slate-100 px-3 py-2 text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+            {marketMsg}
+          </p>
+        )}
       </section>
 
       <section className="card p-5">

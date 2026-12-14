@@ -131,11 +131,12 @@ export const s = {
 
   jobs: {
     title: "All jobs",
-    subtitle: "Sample postings plus any sources you sync. Real listings link out to the original posting.",
+    subtitle: "Live postings pulled from a public job feed, plus the sample data used for the scripted demo.",
     search: "Search role or keyword",
     country: "Country",
     remote: "Remote only",
     visa: "Visa sponsorship",
+    realOnly: "Real postings only",
     experience: "Max years required",
     salary: "Min salary",
     empty: "No jobs match these filters.",
@@ -162,6 +163,7 @@ export const s = {
     saved: "In tracker",
     original: "Original posting",
     sampleOnly: "Sample posting — generated demo data, no external listing",
+    titleLevel: "This feed publishes the role, employer and apply link only. The match % uses the role title, the skills it names and your resume — open the original posting for the full requirements.",
     posted: "Posted",
   },
 

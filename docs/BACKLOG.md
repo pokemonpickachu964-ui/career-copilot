@@ -30,6 +30,17 @@ Each line names what exists today as the substitute.
 
 ## Known limitations
 
+- The live feed is US-heavy new-grad hiring (415 of 503 rows are US, 28 remote, 5 India). Relevant for
+  early-career candidates; an experienced candidate in India will see few local roles until a
+  country-specific source is added. `fetch_market_jobs.py` is written so another GitHub-hosted feed can
+  be plugged in beside it.
+- The feed carries no descriptions, so live rows are matched on title + named skills + location only
+  (`detail_level = "title"`). Fetching each employer ATS page for the full text needs network access
+  this sandbox does not have; the Remotive/Arbeitnow/Adzuna adapters already do that in a normal
+  deployment.
+- `remotive.com` and `arbeitnow.com` are unreachable here (only github.com/api.github.com/registries
+  are allow-listed), so their sync adapters cannot be exercised in this environment.
+
 1. **Parse quality on unusual layouts.** Two-column PDFs and design-heavy resumes lose structure.
    The parse editor exists for exactly this reason; the user can fix and re-save.
 2. **TF-IDF semantic similarity** is lexical. It rewards shared vocabulary, not synonyms. `0.30` is a

@@ -73,7 +73,7 @@ export default function JobDetail() {
             {job.is_sample && <Badge tone="amber">{s.jobs.sample}</Badge>}
             {job.is_remote && <Badge tone="green">Remote</Badge>}
             {job.visa_sponsorship && <Badge tone="indigo">Visa sponsorship</Badge>}
-            <Badge>{job.is_sample ? "Sample data" : `Source: ${job.source}`}</Badge>
+            <Badge tone={job.is_live ? "green" : "neutral"}>{job.is_sample ? "Sample data" : `Live · ${job.source}`}</Badge>
             <Badge>{job.min_exp_years} yrs+</Badge>
             {job.education && <Badge>{job.education}</Badge>}
           </div>
@@ -97,6 +97,12 @@ export default function JobDetail() {
           )}
         </div>
       </header>
+
+      {job.detail_level === "title" && (
+        <p className="rounded-xl bg-sky-50 px-4 py-2 text-xs text-sky-900 dark:bg-sky-950 dark:text-sky-100">
+          {s.job.titleLevel}
+        </p>
+      )}
 
       {notice && (
         <p className="rounded-xl bg-indigo-50 px-4 py-2 text-sm text-indigo-800 dark:bg-indigo-950 dark:text-indigo-200">{notice}</p>

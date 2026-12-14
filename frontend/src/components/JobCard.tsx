@@ -39,7 +39,7 @@ export function JobCard({ job, showMatch = true }: { job: Job; showMatch?: boole
             <Link to={`/jobs/${job.id}`} className="truncate font-semibold text-slate-900 hover:underline dark:text-slate-50">
               {job.title}
             </Link>
-            {job.is_sample && <Badge tone="amber">{s.jobs.sample}</Badge>}
+            {job.is_sample ? <Badge tone="amber">{s.jobs.sample}</Badge> : <Badge tone="green">Live</Badge>}
             {job.is_remote && <Badge tone="green">Remote</Badge>}
             {job.visa_sponsorship && <Badge tone="indigo">Visa</Badge>}
           </div>
@@ -47,7 +47,8 @@ export function JobCard({ job, showMatch = true }: { job: Job; showMatch?: boole
             {job.company} · {job.location}
           </p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            {salaryText(job)} · {job.min_exp_years} yrs+ · {daysAgo(job.posted_at)} · {job.source}
+            {salaryText(job)} · {job.min_exp_years} yrs+ · {daysAgo(job.posted_at)} ·{" "}
+            {job.is_sample ? "sample data" : "live posting"}
           </p>
         </div>
       </div>
