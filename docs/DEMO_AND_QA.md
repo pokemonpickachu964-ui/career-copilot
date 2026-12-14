@@ -133,3 +133,4 @@ Collect real feedback and retrain weekly on it; add provider embeddings behind t
 | Jobs sync says "unreachable" | Sandbox has no outbound access | Expected: the seed data is what the demo uses |
 | `python run.py` prints "Server did not become healthy" | Port taken or install failed | Read the tail of `server.log`; `python run.py status`, then `stop` and start again |
 | A score looks low | Deliberate: the sample job set is a realistic spread | Show "Why this %" — the breakdown explains it |
+| "Your session ended" banner after an update | An old access token was cached by the browser | Sign in again with a demo button; tokens are now held in memory first, so this repairs itself |

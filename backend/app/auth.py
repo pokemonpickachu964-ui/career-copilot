@@ -1,4 +1,5 @@
 """Password hashing, JWT issuing and request guards."""
+import logging
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Optional
@@ -16,6 +17,7 @@ from app.models import User
 
 hasher = PasswordHasher()
 bearer = HTTPBearer(auto_error=False)
+log = logging.getLogger("careercopilot.auth")
 
 # in-memory login rate limit: email -> list of attempt timestamps
 _ATTEMPTS: dict[str, list[float]] = {}
@@ -88,13 +90,35 @@ def clear_failures(email: str) -> None:
     _ATTEMPTS.pop(email, None)
 
 
+def _token_from_request(request: Request, creds: Optional[HTTPAuthorizationCredentials]) -> str | None:
+    """Authorization: Bearer <token> is the contract; X-Access-Token is a fallback for proxies
+    or embedded frames that drop the Authorization header."""
+    if creds is not None and creds.credentials:
+        return creds.credentials
+    header = request.headers.get("x-access-token") or ""
+    return header.strip() or None
+
+
 def current_user(
+    request: Request,
     creds: Optional[HTTPAuthorizationCredentials] = Depends(bearer),
     db: Session = Depends(get_db),
 ) -> User:
-    if creds is None:
+    token = _token_from_request(request, creds)
+    if not token:
+        log.info("auth_missing", extra={"extra_fields": {
+            "path": request.url.path,
+            "has_authorization": bool(request.headers.get("authorization")),
+            "has_x_access": bool(request.headers.get("x-access-token"))}})
         raise HTTPException(status_code=401, detail="Sign in to continue")
-    user_id = decode_token(creds.credentials, "access")
+    try:
+        user_id = decode_token(token, "access")
+    except HTTPException as exc:
+        log.info("auth_rejected", extra={"extra_fields": {
+            "path": request.url.path, "reason": exc.detail,
+            "has_authorization": bool(request.headers.get("authorization")),
+            "token_len": len(token)}})
+        raise
     user = db.get(User, user_id)
     if not user:
         raise HTTPException(status_code=401, detail="Account no longer exists")

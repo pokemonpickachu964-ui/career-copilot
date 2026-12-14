@@ -1,6 +1,6 @@
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { ApiError, Role } from "../api";
+import { ApiError, Role, tokens } from "../api";
 import { useAuth } from "../auth";
 import { s } from "../strings";
 
@@ -15,6 +15,11 @@ export default function Login() {
   const [role, setRole] = useState<Role>("jobseeker");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [expired, setExpired] = useState(false);
+
+  useEffect(() => {
+    setExpired(tokens.takeExpiredNotice());
+  }, []);
 
   const from = (location.state as { from?: string } | null)?.from;
 
@@ -63,6 +68,11 @@ export default function Login() {
         <h1 className="text-xl font-bold text-slate-900 dark:text-white">
           {mode === "signin" ? s.auth.signIn : s.auth.signUp}
         </h1>
+        {expired && (
+          <p role="status" className="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800 dark:bg-amber-950 dark:text-amber-200">
+            Your session ended (the saved sign-in was no longer valid). Sign in again — it takes one click with the demo buttons.
+          </p>
+        )}
         <form className="mt-4 space-y-3" onSubmit={submit}>
           {mode === "signup" && (
             <div>

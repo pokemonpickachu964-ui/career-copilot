@@ -31,3 +31,13 @@ Small, deliberate choices made while building. One line each.
   `date.today()`), so the seeded "2 years of experience" never drifts as time passes.
 - **Each sample resume belongs to its own profile**: the demo job seeker has the backend resume, and
   two extra seeded candidates (Priya, Rohan) give the recruiter portal a real candidate list.
+- **Session tokens live in memory first, localStorage second.** Some embedded preview frames can
+  read a previously stored value while silently refusing writes. Reading localStorage first made the
+  client resend a dead access token forever (401 -> refresh 200 -> 401), which showed up as "Something
+  went wrong / Sign in to continue". Memory is now the source of truth for the page load, localStorage
+  only bootstraps it, and a still-failing retry ends the session once with a clear notice instead of
+  looping.
+- **`X-Access-Token` is accepted next to `Authorization: Bearer`.** A proxy that drops the
+  Authorization header would otherwise make every signed-in page look unauthenticated.
+- **401s are logged with the reason and header presence** (`auth_missing` / `auth_rejected`), never
+  the token itself, so this class of bug is diagnosable from `server.log` next time.

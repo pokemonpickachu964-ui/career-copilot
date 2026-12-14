@@ -32,6 +32,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       setUser(await api.me());
     } catch {
+      if (tokens.access()) tokens.markExpired();
       tokens.clear();
       setUser(null);
     }

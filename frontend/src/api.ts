@@ -1,24 +1,43 @@
 /* Every network call lives here. Only relative "/api/..." URLs. */
 
+/* Storage rules:
+   - memory is the source of truth for this page load (always the freshest value);
+   - localStorage only bootstraps the session once and keeps it across reloads.
+   Some embedded/third-party frames can read an old value but silently refuse writes. If we read
+   localStorage first, those frames keep sending a dead access token forever, so the API returns
+   401 and the refresh loop never fixes it. Memory first removes that whole failure mode. */
 const memoryStore = new Map<string, string>();
+let hydrated = false;
+
+function hydrate(): void {
+  if (hydrated) return;
+  hydrated = true;
+  try {
+    for (const key of ["cc.access", "cc.refresh", "cc.session"]) {
+      const value = window.localStorage.getItem(key);
+      if (value) memoryStore.set(key, value);
+    }
+  } catch {
+    /* storage unavailable: the in-memory session still works for this tab */
+  }
+}
 
 export const storage = {
   get(key: string): string | null {
-    try {
-      return window.localStorage.getItem(key) ?? memoryStore.get(key) ?? null;
-    } catch {
-      return memoryStore.get(key) ?? null;
-    }
+    hydrate();
+    return memoryStore.get(key) ?? null;
   },
   set(key: string, value: string): void {
+    hydrate();
     memoryStore.set(key, value);
     try {
       window.localStorage.setItem(key, value);
     } catch {
-      /* private mode: memory fallback is enough */
+      /* private mode or partitioned storage: memory keeps this tab working */
     }
   },
   remove(key: string): void {
+    hydrate();
     memoryStore.delete(key);
     try {
       window.localStorage.removeItem(key);
@@ -52,16 +71,27 @@ export class ApiError extends Error {
   }
 }
 
+const SESSION = "cc.session";
+
 export const tokens = {
   access: () => storage.get(ACCESS),
   refresh: () => storage.get(REFRESH),
   save(access: string, refresh: string) {
     storage.set(ACCESS, access);
     storage.set(REFRESH, refresh);
+    storage.remove(SESSION);
   },
   clear() {
     storage.remove(ACCESS);
     storage.remove(REFRESH);
+  },
+  markExpired() {
+    storage.set(SESSION, "expired");
+  },
+  takeExpiredNotice(): boolean {
+    const expired = storage.get(SESSION) === "expired";
+    storage.remove(SESSION);
+    return expired;
   },
 };
 
@@ -94,11 +124,18 @@ async function raw<T>(path: string, init: RequestInit, retry = true): Promise<T>
   const headers = new Headers(init.headers);
   if (!(init.body instanceof FormData)) headers.set("Content-Type", "application/json");
   const access = tokens.access();
-  if (access) headers.set("Authorization", `Bearer ${access}`);
+  if (access) {
+    headers.set("Authorization", `Bearer ${access}`);
+    // Some preview proxies/iframes drop unknown request headers; a second carrier costs 40 bytes.
+    headers.set("X-Access-Token", access);
+  }
   const response = await fetch(`/api${path}`, { ...init, headers });
-  if (response.status === 401 && retry && tokens.refresh()) {
-    if (await tryRefresh()) return raw<T>(path, init, false);
+  if (response.status === 401) {
+    if (retry && tokens.refresh() && (await tryRefresh())) return raw<T>(path, init, false);
+    // Either there is no refresh token, or the retried request was still rejected: end the session
+    // once and send the user to the sign-in page instead of looping on 401s.
     tokens.clear();
+    tokens.markExpired();
     window.dispatchEvent(new Event("cc:signed-out"));
   }
   if (!response.ok) {

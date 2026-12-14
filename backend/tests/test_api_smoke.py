@@ -65,3 +65,23 @@ def test_protected_route_needs_token(client):
 def test_role_checks(client, auth, admin_auth):
     assert client.post("/api/v1/jobs/sync", headers=auth).status_code == 403
     assert client.get("/api/v1/recruiter/jobs", headers=auth).status_code == 403
+
+
+def test_token_accepted_from_either_header(client, auth):
+    token = auth["Authorization"].split(" ", 1)[1]
+    by_bearer = client.get("/api/v1/matches/summary", headers={"Authorization": f"Bearer {token}"})
+    by_fallback = client.get("/api/v1/matches/summary", headers={"X-Access-Token": token})
+    assert by_bearer.status_code == 200
+    assert by_fallback.status_code == 200
+    assert by_bearer.json() == by_fallback.json()
+
+
+def test_expired_or_bad_token_is_a_clean_401(client):
+    stale = client.get("/api/v1/matches", headers={"Authorization": "Bearer not-a-real-token"})
+    assert stale.status_code == 401
+    assert set(stale.json()) == {"type", "title", "status", "detail"}
+    assert stale.json()["detail"] == "Invalid token"
+
+    missing = client.get("/api/v1/matches")
+    assert missing.status_code == 401
+    assert missing.json()["detail"] == "Sign in to continue"

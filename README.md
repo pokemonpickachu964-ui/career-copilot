@@ -100,6 +100,11 @@ experience, salary, pagination), `GET /matches`, `GET /jobs/{id}/explain`, `POST
 
 Errors always look like `{"type", "title", "status", "detail"}`.
 
+Auth accepts the access token in `Authorization: Bearer <token>` (the contract) or in an
+`X-Access-Token` header as a fallback, and the client sends both — some embedded preview frames and
+proxies drop the first. Access tokens are kept in memory for the page lifetime and cached in
+localStorage only to survive a reload, so a stale cached token can never win over a fresh one.
+
 ---
 
 ## Tests
