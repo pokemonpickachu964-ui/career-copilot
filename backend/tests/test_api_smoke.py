@@ -1,0 +1,67 @@
+def test_health(client):
+    response = client.get("/api/health")
+    assert response.status_code == 200
+    body = response.json()
+    assert body["app"] == "careercopilot"
+    assert body["status"] == "ok"
+    assert isinstance(body["pid"], int)
+
+
+def test_docs_and_openapi(client):
+    assert client.get("/api/openapi.json").status_code == 200
+    assert client.get("/api/docs").status_code == 200
+
+
+def test_metrics_is_public(client):
+    body = client.get("/api/metrics").json()
+    assert body["jobs"] >= 60
+    assert "seed" in body["sources"]
+
+
+def test_demo_login_versions(client):
+    for role in ("jobseeker", "recruiter"):
+        response = client.post("/api/v1/auth/demo", json={"role": role})
+        assert response.status_code == 200
+        assert response.json()["user"]["role"] == role
+
+
+def test_demo_never_returns_admin(client):
+    response = client.post("/api/v1/auth/demo", json={"role": "admin"})
+    assert response.status_code == 200
+    assert response.json()["user"]["role"] == "jobseeker"
+
+
+def test_register_login_refresh(client):
+    created = client.post("/api/v1/auth/register",
+                          json={"name": "Test User", "email": "tester@example.com", "password": "Secret123!"})
+    assert created.status_code == 200, created.text
+    tokens = created.json()
+    me = client.get("/api/v1/auth/me", headers={"Authorization": f"Bearer {tokens['access_token']}"})
+    assert me.json()["email"] == "tester@example.com"
+
+    refreshed = client.post("/api/v1/auth/refresh", json={"refresh_token": tokens["refresh_token"]})
+    assert refreshed.status_code == 200
+    assert refreshed.json()["access_token"]
+
+    bad = client.post("/api/v1/auth/login", json={"email": "tester@example.com", "password": "wrong"})
+    assert bad.status_code == 401
+    assert set(bad.json()) == {"type", "title", "status", "detail"}
+
+
+def test_jobs_pagination_and_filters(client, auth):
+    page = client.get("/api/v1/jobs", params={"page": 1, "page_size": 5}, headers=auth).json()
+    assert len(page["items"]) == 5
+    assert page["total"] >= 60
+    remote = client.get("/api/v1/jobs", params={"remote": "true"}, headers=auth).json()
+    assert all(item["is_remote"] for item in remote["items"])
+    india = client.get("/api/v1/jobs", params={"country": "India", "page_size": 50}, headers=auth).json()
+    assert all(item["country"] == "India" for item in india["items"])
+
+
+def test_protected_route_needs_token(client):
+    assert client.get("/api/v1/matches").status_code == 401
+
+
+def test_role_checks(client, auth, admin_auth):
+    assert client.post("/api/v1/jobs/sync", headers=auth).status_code == 403
+    assert client.get("/api/v1/recruiter/jobs", headers=auth).status_code == 403
